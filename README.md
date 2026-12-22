@@ -2,6 +2,8 @@
 
 Android app that wakes you up before your bus stop.
 
+![Screenshots of the app](img/screenshot.jpg)
+
 Sometimes I fall asleep on the bus and I'm afraid of missing my stop. A normal alarm doesn't work because the bus can be late, so this app uses the GPS.
 
 ## How to use it
