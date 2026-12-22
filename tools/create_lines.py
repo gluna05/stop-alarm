@@ -3,6 +3,7 @@
 # python tools/create_lines.py folder1 folder2
 
 import csv
+import math
 import sys
 
 # only lines with some stop in this area (Barcelona and around)
@@ -21,17 +22,49 @@ def in_area(stop):
     return MIN_LAT < lat < MAX_LAT and MIN_LON < lon < MAX_LON
 
 
-# starts with the longest path and adds the stops that only the others have
-def join_paths(options):
+def distance(stop1, stop2):
+    lat = (float(stop1["stop_lat"]) - float(stop2["stop_lat"])) * 111
+    lon = (float(stop1["stop_lon"]) - float(stop2["stop_lon"])) * 83
+    return math.sqrt(lat * lat + lon * lon)
+
+
+# extra km if we put the stop in that position
+def extra_distance(result, position, stop, stops):
+    extra = 0
+    if position > 0:
+        extra += distance(stops[result[position - 1]], stops[stop])
+    if position < len(result):
+        extra += distance(stops[stop], stops[result[position]])
+    if 0 < position < len(result):
+        extra -= distance(stops[result[position - 1]], stops[result[position]])
+    return extra
+
+
+# Some buses of the same line have different stops. It starts with the longest path
+# and adds the stops that only the others have, where they add less distance.
+def join_paths(options, stops):
     options = sorted(options, key=lambda path: (-len(path), path))
     result = list(options[0])
     for path in options[1:]:
         for i in range(len(path)):
-            if path[i] not in result:
-                position = 0
-                if i > 0:
-                    position = result.index(path[i - 1]) + 1
-                result.insert(position, path[i])
+            if path[i] in result:
+                continue
+
+            # it must be after the previous stop and before the next one in common
+            first = 0
+            if i > 0:
+                first = result.index(path[i - 1]) + 1
+            last = len(result)
+            for stop in path[i + 1:]:
+                if stop in result and result.index(stop) >= first:
+                    last = result.index(stop)
+                    break
+
+            best = first
+            for position in range(first, last + 1):
+                if extra_distance(result, position, path[i], stops) < extra_distance(result, best, path[i], stops):
+                    best = position
+            result.insert(best, path[i])
     return result
 
 
@@ -91,7 +124,7 @@ def get_lines(folder):
                 continue
 
             line_stops = []
-            for stop in join_paths(paths[key]):
+            for stop in join_paths(paths[key], stops):
                 line_stops.append(stops[stop])
 
             near = False
