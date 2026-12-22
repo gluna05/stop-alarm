@@ -13,8 +13,13 @@
     <string name="turn_on_gps">Activa la ubicación del móvil</string>
     <string name="channel_trip">Viaje en curso</string>
     <string name="channel_alarm">Alarma</string>
-    <string name="choose_bus">Elegir parada de bus</string>
+    <string name="choose_bus">Elegir bus</string>
     <string name="choose_line">Elige tu línea</string>
     <string name="search_hint">Número o destino</string>
     <string name="data_source">Datos: AMB (22 de diciembre de 2026) y Generalitat de Catalunya. Departament de Territori, Habitatge i Transició Ecològica (18 de diciembre de 2026)</string>
+    <string name="favourites">Favoritas</string>
+    <string name="no_favourites">Todavía no tienes paradas favoritas</string>
+    <string name="save_stop">Guardar esta parada</string>
+    <string name="delete_stop">Borrar esta parada</string>
+    <string name="close">Cerrar</string>
 </resources>

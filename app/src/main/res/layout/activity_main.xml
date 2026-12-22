@@ -36,11 +36,25 @@
             android:layout_height="48dp"
             android:max="18" />
 
-        <Button
-            android:id="@+id/button_lines"
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="56dp"
-            android:text="@string/choose_bus" />
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/button_lines"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="@string/choose_bus" />
+
+            <Button
+                android:id="@+id/button_favourites"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="@string/favourites" />
+        </LinearLayout>
 
         <Button
             android:id="@+id/button"

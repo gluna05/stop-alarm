@@ -8,7 +8,7 @@ Sometimes I fall asleep on the bus and I'm afraid of missing my stop. A normal a
 
 ## How to use it
 
-1. Choose your bus line and your stop, or tap any place on the map
+1. Choose your bus line and your stop, or tap any place on the map. The stops you use a lot can be saved as favourites
 2. Choose the distance (from 200 m to 2 km)
 3. Press Start and lock the phone
 
@@ -18,6 +18,7 @@ When you are close to the stop it rings and vibrates until you stop it. If the G
 
 - `MainActivity`: the screen with the map
 - `LinesActivity`: the list of bus lines and stops
+- `Favourites`: the favourite stops
 - `TripService`: follows the trip and plays the alarm
 - `Trip`: calculates when to ring and how often to check the GPS
 
@@ -33,8 +34,8 @@ python tools/create_lines.py amb_folder generalitat_folder
 
 ## To do
 
+- The route is drawn with straight lines between the stops, it should follow the streets
 - Add the buses of TMB
-- Save favourite stops
 - It doesn't work on the metro because there is no GPS
 
 Map: © OpenStreetMap contributors

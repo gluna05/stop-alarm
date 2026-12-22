@@ -485,8 +485,8 @@ S;la Granota (Benzinera) (D);41.756605;2.120306
 S;ctra. Moià (Piscines) (D);41.752017;2.122571
 S;ctra. Barcelona (CAP) (D);41.749697;2.124369
 S;cruïlla Sant Quirze (Taller Bou) (D);41.728685;2.143501
-S;Camí de Mas Badó (D);41.718115;2.151999
 S;Can Pereredes (Ajuntament) (D) MB0650;41.727688;2.151871
+S;Camí de Mas Badó (D);41.718115;2.151999
 S;els Torrents;41.727268;2.158975
 S;Camping l'Illa (D);41.723739;2.166399
 S;urb. les Torres;41.719668;2.171725
@@ -953,13 +953,13 @@ S;ctra. Moià (Piscines) (A);41.752053;2.122609
 S;la Fàbrega (A);41.776078;2.10616
 S;IES Moianès (A);41.806201;2.099632
 S;ctra. Vic - av. Vila (A);41.809191;2.099033
-L;253;IES Carrasco i Formiguera (av. Escoles);Gallifa - Sant Feliu de Codines - Empresa Sagalés, SA
+L;253;Caldes de Montbui (estació d'autobusos);Gallifa - Sant Feliu de Codines - Empresa Sagalés, SA
 S;ctra. Sant Feliu - c. Raval MB0352;41.694085;2.117791
 S;c. Anselm Clavé (Cor de Maria) (D) MB0412;41.689533;2.161371
 S;pl. Dr. Robert (Ajuntament) (A) MB0414;41.688194;2.164879
-S;Caldes de Montbui (estació d'autobusos);41.629302;2.165768
 S;Roca Grossa (A);41.69178;2.170014
 S;IES Carrasco i Formiguera (av. Escoles);41.692906;2.165741
+S;Caldes de Montbui (estació d'autobusos);41.629302;2.165768
 L;253;ctra. Sant Feliu - c. Raval MB0352;Gallifa - Sant Feliu de Codines - Empresa Sagalés, SA
 S;Caldes de Montbui (estació d'autobusos);41.629302;2.165768
 S;IES Carrasco i Formiguera (av. Escoles);41.692906;2.165741
@@ -976,8 +976,8 @@ S;la Casa Nova de la Coma;41.784084;2.106935
 S;la Fàbrega (D);41.77634;2.105655
 S;pol. ind. el Vapor (D);41.761568;2.117838
 S;la Granota (Benzinera) (D);41.756605;2.120306
-S;ctra. Barcelona (CAP) (D);41.749697;2.124369
 S;ctra. Castellcir (CAP);41.749952;2.12459
+S;ctra. Barcelona (CAP) (D);41.749697;2.124369
 S;c. Major - c. Llum;41.760645;2.147686
 S;av. Santa Coloma (Església);41.760651;2.150934
 S;av. Santa Coloma - Camí de les Sureres;41.762208;2.149446
@@ -1001,8 +1001,6 @@ S;pl. Lluís Companys- entrada Caldes (A) MB0408;41.632319;2.170657
 S;Caldes de Montbui (estació d'autobusos);41.629302;2.165768
 S;pl. Lluís Companys (D) MB0407;41.632043;2.171076
 S;ctra. Caldes - c. la Vall;41.639551;2.1992
-S;ctra. Caldes (Can Farell) (D);41.632707;2.222556
-S;ctra. Caldes - c. Guatlla MB0677;41.630181;2.230314
 S;Camí de Caldes - ctra. Terrassa-Mataró (D);41.640059;2.199139
 S;Camí de Caldes - c. Valls (D);41.642228;2.204709
 S;Camí de Caldes - Camí de Can Vidal (D);41.643934;2.211942
@@ -1016,6 +1014,8 @@ S;ctra. Sagrera - c. Jaume I;41.651848;2.229752
 S;Can Brustenga (D) MB0445;41.645992;2.231246
 S;Can Torres (D) MB0444;41.64098;2.232496
 S;el Rieral - la Sala (D) MB0443 PNL;41.638866;2.232461
+S;ctra. Caldes (Can Farell) (D);41.632707;2.222556
+S;ctra. Caldes - c. Guatlla MB0677;41.630181;2.230314
 S;cruïlla ctra. Caldes (CAP) (D) MB0437 PNL;41.626074;2.234901
 S;c. Anselm Clavé - c. Menorca (D);41.619633;2.236727
 S;c. Anselm Clavé - Costa de Can Puig MB0440;41.612648;2.238118
@@ -1066,8 +1066,8 @@ S;urb. les Torres;41.719668;2.171725
 S;Camping l'Illa (A);41.723727;2.166492
 S;el Cerdà;41.725804;2.163257
 S;els Torrents;41.727268;2.158975
-S;Can Pereredes (Ajuntament) (A);41.727734;2.151967
 S;Camí de Mas Badó (A);41.718571;2.151497
+S;Can Pereredes (Ajuntament) (A);41.727734;2.151967
 S;cruïlla Sant Quirze (Taller Bou) (A) Ms;41.729367;2.143247
 S;ctra. Barcelona (CAP) MB0416;41.749154;2.124497
 S;ctra. Castellcir (CAP);41.749952;2.12459
@@ -1137,12 +1137,12 @@ S;pg. Remei (Camping);41.64192;2.160052
 S;pg. Remei (Ermita) (D);41.641139;2.162235
 S;pg. Remei - Raval;41.638439;2.161328
 S;Pg. Remei, 1;41.635982;2.162421
+S;c. Balmes - c. Bigues;41.635341;2.164023
+S;c. Balmes - c. Joaquim Mumbrú;41.633879;2.165962
 S;pl. Lluís Companys- entrada Caldes (A) MB0408;41.632319;2.170657
 S;pl. Oli (IES Manolo Hugué) (A);41.629299;2.17092
 S;av. Pi i Margall (Escola Pia);41.626258;2.168867
 S;IES Pic del Vent (D);41.623916;2.167513
-S;c. Balmes - c. Bigues;41.635341;2.164023
-S;c. Balmes - c. Joaquim Mumbrú;41.633879;2.165962
 S;Caldes de Montbui (estació d'autobusos);41.629302;2.165768
 L;293;Caldes de Montbui (estació d'autobusos);Urbà Caldes de Montbui: Can Valls - Ferrocarriles y Transportes, SA
 S;Caldes de Montbui (estació d'autobusos);41.629302;2.165768
@@ -1231,8 +1231,8 @@ S;plaça Ratapinyada;41.602043;2.186689
 S;c. Gaig - c. Pinsà;41.599458;2.185863
 S;c. Gaig - c. Major;41.595813;2.185794
 S;av. Catalunya - c. de Dalt;41.595199;2.180498
-S;Camí Reial - pl. Alzina (Mercat);41.590181;2.17844
 S;av. Diagonal (IES Ramon Casas) (D);41.590089;2.176905
+S;Camí Reial - pl. Alzina (Mercat);41.590181;2.17844
 S;av. Catalunya (pl. Alzina) (D) MB0326;41.589723;2.179884
 S;av. Catalunya - c. Riereta;41.585641;2.180208
 S;av. Catalunya - c. Can Cortès (D) MB0328 PNL;41.584407;2.180298
@@ -1257,10 +1257,10 @@ S;c. Nou - c. Pescadors;41.576391;2.163809
 S;c. Nou - Camí Serra de Ponent;41.579097;2.166474
 S;Rbla. del Mestre Pou, 24 / Can Cortés parada bus;41.582282;2.168095
 S;Camí de Can Riera - c. la Sagrera;41.583718;2.169018
-S;ctra. Sentmenat (Cementiri);41.586927;2.160691
-S;ctra. Sentmenat, 12 - c. Sant Jaume;41.58502;2.166477
 S;c. Montjuïc - c. Oliana (A);41.586314;2.169284
 S;Can Duran (rtda. c. Tarragona);41.589706;2.168069
+S;ctra. Sentmenat (Cementiri);41.586927;2.160691
+S;ctra. Sentmenat, 12 - c. Sant Jaume;41.58502;2.166477
 S;c. Montjuïc - c. Oliana (D);41.586354;2.169203
 S;c. Folch i Torres - Carrerada (CEIP);41.586248;2.17634
 S;c. Folch i Torres (Escola Marinada);41.588012;2.175538
@@ -1484,22 +1484,22 @@ S;av. Prat de la Riba - c. Sant Pere;41.672791;2.215386
 S;av. Prat de la Riba (Poliesportiu) (A);41.675032;2.211732
 S;Can Pruna (Ajuntament) (A);41.678955;2.208811
 S;les Barbotes;41.683352;2.207485
+S;ctra. Sant Feliu - av. Sant Vicenç (A);41.690233;2.200339
 S;av. Sant Vicenç - ctra. Sant Feliu (A);41.690568;2.200094
 S;Riells (av.St.Vicenç - Mn.Jaume Plans);41.695221;2.196765
 S;Riells del Fai (pl. Viaplana) MB0448;41.699863;2.198545
-S;ctra. Sant Feliu - av. Sant Vicenç (A);41.690233;2.200339
 S;Racó del Bosc;41.689269;2.187795
 S;Font de la Diputació (A);41.682038;2.16317
 S;pl. Dr. Robert (Ajuntament) (A) MB0414;41.688194;2.164879
 S;Roca Grossa (A);41.69178;2.170014
 L;340;pg. Muntanya (Hospital) (A);Sant Feliu de Codines-Granollers - Empresa Sagalés, SA
-S;Riells del Fai (pl. Viaplana) MB0448;41.699863;2.198545
-S;Riells (av. Sant Vicenç - el Regassol);41.694657;2.19727
-S;av. Sant Vicenç - ctra. Sant Feliu (D);41.690424;2.200173
 S;Roca Grossa (D);41.691544;2.169811
 S;pl. Dr. Robert (Ajuntament) (D) MB0413;41.68822;2.164748
 S;Pl. Lluís Companys - Font de la Diputació (D);41.683265;2.163443
 S;Racó del Bosc;41.689269;2.187795
+S;Riells del Fai (pl. Viaplana) MB0448;41.699863;2.198545
+S;Riells (av. Sant Vicenç - el Regassol);41.694657;2.19727
+S;av. Sant Vicenç - ctra. Sant Feliu (D);41.690424;2.200173
 S;ctra. Sant Feliu - av. Sant Vicenç (D);41.690203;2.200551
 S;les Barbotes;41.683352;2.207485
 S;Can Pruna (Ajuntament) (D);41.678867;2.208825
@@ -2148,12 +2148,12 @@ S;Rec del Molí - c. Sant Antoni;41.528751;2.223676
 S;ctra. Conreria (Parc Sant Jordi) (A)parada bus;41.526836;2.227051
 S;ctra. Conreria - av. Catalunya;41.52322;2.230524
 S;ctra. Conreria - c. Montserrat Roig (CAP);41.522529;2.231336
-S;ctra. Conreria (pl. Vila -Ajuntament)) (D);41.520288;2.232325
 S;c. Buxó Baliarda (IES Alba del Vallès);41.521909;2.232911
 S;av. Can Ribalta - c. Pintor Fortuny;41.523361;2.234536
 S;c. Mn. Cinto Verdaguer - av. Can Ribalta;41.522818;2.236442
 S;c. Joan XXIII (Jardins);41.520139;2.238281
 S;c. Tenor Viñas - c. Verge del Pilar;41.51995;2.235624
+S;ctra. Conreria (pl. Vila -Ajuntament)) (D);41.520288;2.232325
 S;c. Verge del Pilar - c. Sant Jacint (D);41.519666;2.233047
 S;c. Prat de la Riba (Ajuntament) (A);41.518507;2.232602
 S;c. Prat de la Riba - c. Mn. Francesc (A);41.517021;2.236297
@@ -2594,9 +2594,9 @@ S;av. Meridiana - c. s'Agaró;41.448176;2.18793
 S;av. Meridiana - av. Rio de Janeiro;41.443061;2.18625
 S;Barcelona Sant Andreu (estació d'autobusos);41.431401;2.183053
 L;430;Centre Penitenciari Quatre Camins;Granollers-Centre Penitenciari Quatre Camins - Empresa Sagalés, SA
-S;Estació de França Granollers-Marquesina B;41.599665;2.2907
 S;Barcelona Sant Andreu (estació d'autobusos);41.431401;2.183053
 S;av. Meridiana (pl. Mn. Clapés);41.442273;2.186384
+S;Estació de França Granollers-Marquesina B;41.599665;2.2907
 S;Centre Penitenciari Quatre Camins;41.576894;2.293397
 L;465;Estació de Rodalies de Sant Sadurní;Mediona - Sant Sadurní d'Anoia - La Hispano Llacunense, SL
 S;les Cases Noves de Can Pardo;41.462793;1.58772
@@ -2638,7 +2638,7 @@ S;UAB (Eix Central Sud);41.49948;2.109212
 S;BV-2249 - rotonda rda. Francesc Macià (La Fanga);41.44425;1.866672
 S;pl. Pont Romà (PuntBus);41.425428;1.790123
 S;Vilafranca del Penedès (estació d'autobusos);41.3416;1.701853
-L;500;ctra. Santa Coloma - av. Sant Salvador;Granollers - Barcelona per carretera - Empresa Sagalés, SA
+L;500;av. Meridiana, 140 - c. Aragó (el Clot);Granollers - Barcelona per carretera - Empresa Sagalés, SA
 S;Estació de França Granollers-Marquesina B;41.599665;2.2907
 S;Granollers (estació d'autobusos);41.606599;2.29115
 S;pg. Muntanya (Hospital) (A);41.612478;2.294758
@@ -2671,11 +2671,11 @@ S;Oliveres (Francesc Macià - Juli Garreta);41.459586;2.193343
 S;Singuerlín (Francesc Macià - M.D. Pilar);41.457708;2.200622
 S;av. Santa Coloma - pg. Llorenç Serra;41.450515;2.206838
 S;av. Generalitat - c. Sant Jordi (D);41.441837;2.210628
+S;ctra. Santa Coloma - av. Sant Salvador;41.434388;2.215587
 S;pg. Pollancreda - c. Nebot;41.433473;2.212744
 S;rbla. Guipúscoa (Metro la Pau);41.423348;2.206192
 S;rbla. Guipúscoa - c. Bac de Roda;41.415029;2.195017
 S;av. Meridiana, 140 - c. Aragó (el Clot);41.409411;2.187024
-S;ctra. Santa Coloma - av. Sant Salvador;41.434388;2.215587
 L;500;pg. Muntanya (Hospital) (A);Granollers - Barcelona per carretera - Empresa Sagalés, SA
 S;av. Meridiana, 140 - c. Aragó (el Clot);41.409411;2.187024
 S;rbla. Guipúscoa - c. Espronceda;41.41406;2.194311
@@ -2850,15 +2850,15 @@ S;IES el Sui - IES Manel Raspall;41.647551;2.363237
 S;cruïlla les Pungoles (A);41.667387;2.358299
 S;ctra. Cardedeu - av. Ca l'Esmandia (A);41.679705;2.356927
 S;Camí de les Garrigues;41.681994;2.35878
+S;av. Mirador - ctra. Vilamajor;41.681182;2.361685
 S;Can Sebastianet (c. Romaní);41.680124;2.363333
 S;Camí de la Seca (Can Pruna);41.679727;2.365764
 S;Faldes del Montseny (Montserrat - Bruguer);41.688029;2.365989
-S;c. Pirineus - av. la Llum;41.694654;2.366801
-S;av. Mirador - ctra. Vilamajor;41.681182;2.361685
 S;av. Mirador - c. Riera;41.686676;2.35921
 S;av. Mirador - c. Sant Pere;41.689414;2.359117
 S;av. Mirador - c. Sant Salvador;41.691518;2.359351
 S;Can Volard (Parc de l'Agermanament);41.695396;2.364006
+S;c. Pirineus - av. la Llum;41.694654;2.366801
 S;Can Volard (Barcelona - av.Can Volard);41.700993;2.367371
 S;Can Volard (av.Can Volard - Formentera);41.698793;2.365682
 S;Can Volard (Parc de l'Agermanament);41.695396;2.364006
@@ -2867,9 +2867,9 @@ S;av. Mirador - c. Sant Pere;41.689414;2.359117
 S;av. Mirador - c. Riera;41.686676;2.35921
 S;c. Riera - c. Bruguer;41.69024;2.357169
 S;av. Josep Crous (Punt d'Informació);41.693092;2.354022
-S;la Rosaleda (av.Salvador Parera i Pou) (A);41.688862;2.353373
 S;urb. Cànoves Residencial;41.694755;2.346636
 S;la Rosaleda (av.Salvador Parera i Pou) (D);41.68889;2.35324
+S;la Rosaleda (av.Salvador Parera i Pou) (A);41.688862;2.353373
 S;ctra. Cardedeu - av. Ca l'Esmandia (D);41.679605;2.356803
 S;Ca l'Esmandia (av.Ca l'Esmandia-Amadeu Vives);41.677096;2.353379
 S;Ca l'Esmandia (Parc 4 Estacions) MB0449;41.677964;2.349263
@@ -2946,12 +2946,12 @@ S;Estació de Rodalies de Mataró (D);41.533991;2.445938
 S;av. Maresme (Tecnocampus) (D) MNG;41.529864;2.436503
 S;av. President Companys (edif. Vidre) (D);41.53263;2.432994
 S;pl. Serra i Xifra (CAP el Maresme);41.536505;2.430596
-S;pol. ind. el Cros (Camí del Mig) MB0275;41.532051;2.420691
-S;pol. ind. Can Negoci;41.541144;2.416365
 S;av. Gatassa, 7 (Institut Català de la Salut);41.536951;2.430475
 S;av. Gatassa (Escola Universitària);41.538056;2.427279
+S;pol. ind. el Cros (Camí del Mig) MB0275;41.532051;2.420691
 S;Cerdanyola (Puig Cadafalch - M.Auxiliadora);41.540374;2.424449
 S;Cerdanyola (Puig i Cadafalch - c. Olot);41.540959;2.421574
+S;pol. ind. Can Negoci;41.541144;2.416365
 S;c. Joan XXIII - c. Molí;41.554948;2.405761
 S;av. Puig i Cadafalch, 42 - c. Dr. Farrero parada bus MB0279;41.552921;2.40405
 S;pl. Sant Crist - rtda. Pi Gros parada bus MB0278;41.551061;2.406612
@@ -3006,10 +3006,10 @@ S;av. Puig i Cadafalch, 42 - c. Dr. Farrero parada bus MB0279;41.552921;2.40405
 S;pl. Sant Crist - rtda. Pi Gros parada bus MB0278;41.551061;2.406612
 S;ctra. Argentona (Can Gualba);41.547901;2.414723
 S;ctra. Argentona (Garden Center) (D);41.543471;2.417956
+S;pol. ind. Can Negoci;41.541144;2.416365
 S;Cerdanyola (Puig i Cadafalch - Torre Palauet);41.540768;2.4221
 S;Cerdanyola (av.Gatassa - Puig i Cadafalch);41.540057;2.425727
 S;av. Gatassa (Escola Universitària);41.538056;2.427279
-S;pol. ind. Can Negoci;41.541144;2.416365
 S;pol. ind. el Cros (Camí del Mig) MB0275;41.532051;2.420691
 S;pl. Serra i Xifra (CAP el Maresme);41.536505;2.430596
 S;av. President Companys (edif. Vidre) (A);41.532705;2.432613
@@ -4375,49 +4375,13 @@ S;Cal Coracero - Cal Fernando;41.317514;2.135303
 S;Av. l'Estany de la Messeguera - Cal Pi de l'Olla;41.319093;2.139824
 S;Cal Truco - Edifici Àrea PIF;41.318122;2.14268
 S;Terminal BEST;41.305472;2.134247
-L;902;Begues Park (av. Sadurní - Tajo);Olesa de Bonesvalls-Begues-Gavà - La Hispano de Fuente en Segures, SA (HIFE)
-S;ctra. Sta.Creu de Calafell (Parc del Calamot);41.29729;2.002025
-S;ctra. Sta.Creu de Calafell - c. Progrés;41.29957;2.004479
-S;ctra. Sta.Creu de Calafell (c. Salamanca);41.301195;2.006323
-S;ctra. Sta.Creu de Calafell - rbla. Lluc;41.304482;2.009543
-S;Riera de Sant Llorenç - av. Gavà;41.306473;2.008558
-S;Riera de Sant Llorenç (Can Cellerès);41.307856;2.00598
-S;av. Generalitat (Hospital) (D);41.311278;2.016345
-S;rbla. Pompeu Fabra (pl. Batista i Roca);41.308612;2.003873
-S;rbla. Pompeu Fabra - av. Joan XXIII;41.310191;2.002077
-S;rbla. Pompeu Fabra (pl. Amadeu Vives);41.311036;1.997715
-S;rbla. Pompeu Fabra - c. Joan I;41.310689;1.994561
-S;av. Eramprunyà - c. Joan Carles I;41.308482;1.991539
-S;Ermita Mare de Déu de Bruguers (A);41.314789;1.961826
-S;av. Torres Vilaró - c. Rectoria;41.327868;1.94355
-S;av. Torres Vilaró - c. Puigllançada (A);41.32848;1.935641
-S;c. Baronia d'Eramprunyà - av. Torres Vilaró;41.329253;1.930574
-S;c. Ferran Muñoz - c. Bosc;41.33072;1.926606
-S;c. Ferran Muñoz (Església);41.331746;1.922634
-S;c. Ferran Muñoz (Bombers);41.332785;1.919115
-S;c. Nord - c. Jaume Petit;41.334871;1.917814
-S;c. Santa Eulàlia - c. Esports (zona esportiva);41.336141;1.919562
-S;c. Tarragona (Residència Novaurora);41.337281;1.915959
-S;c. Jaume Petit - c. Barcelona;41.336257;1.916246
-S;c. València - c. Jimeno Navarro;41.33542;1.915845
-S;c. Sant Eudald - c. Prat de Llobregat;41.334443;1.914431
-S;c. Sant Eudald - c. Cal Frare;41.334917;1.911153
-S;c. Sant Eudald - c. Indústria;41.334486;1.907524
-S;c. Sant Eudald - c. València;41.335031;1.906159
-S;Begues Park (ctra.) (A) MB0199;41.337048;1.900376
-S;urb. Can Xacó (A);41.346347;1.850891
-S;av. Hospital - ctra. Begues (A);41.347036;1.846767
-S;Begues Park (Sadurní - Ebre) MB0201;41.340339;1.900211
-S;pl. Creu - c. Raval, 2 parada bus MB0151;41.352679;1.850409
-S;cruïlla Can Mitjans;41.349206;1.817385
-S;Begues Park (av. Sadurní - Tajo);41.342867;1.901358
 L;902;av. Paral·lel - pl. Espanya parada bus;Olesa de Bonesvalls-Begues-Barcelona - La Hispano de Fuente en Segures, SA (HIFE)
-S;Begues Park (av. Sadurní - Tajo);41.342867;1.901358
-S;Begues Park (Sots-tinent Aguilar - Ebre);41.339989;1.902771
-S;Begues Park (Sots-tinent Aguilar - ctra.);41.337407;1.900282
 S;pl. Creu - c. Raval, 2 parada bus MB0151;41.352679;1.850409
 S;av. Hospital - ctra. Begues (D) MB0152;41.347075;1.846689
 S;urb. Can Xacó (D) MB0150;41.346243;1.850865
+S;Begues Park (av. Sadurní - Tajo);41.342867;1.901358
+S;Begues Park (Sots-tinent Aguilar - Ebre);41.339989;1.902771
+S;Begues Park (Sots-tinent Aguilar - ctra.);41.337407;1.900282
 S;Begues Park (ctra.) (D) MB0198;41.336971;1.900322
 S;Camí Ral (IES Begues);41.335282;1.905085
 S;Camí Ral (Barri Campamà) MB0200;41.333998;1.907371
@@ -4455,6 +4419,8 @@ S;ctra. Sta.Creu de Calafell - c. Àlaba;41.330877;2.040787
 S;ctra. Sta.Creu Calafell (pl. Llobregat) (D);41.333381;2.044037
 S;ctra. el Prat - ctra. Sta.Creu de Calafell;41.334911;2.047062
 S;ctra. el Prat - av. Marina;41.334637;2.050974
+S;ctra. Sta.Creu Calafell (pl. Europa) (D);41.336237;2.046278
+S;ctra.Sta.Creu Calafell (Hospital Comarcal) (D);41.33933;2.047799
 S;ctra. el Prat (Tradisa) (D);41.33145;2.074503
 S;Autovia de Castelldefels - c. Major (D);41.334072;2.092667
 S;Gran Via (Cotxeres de Ponent de TMB);41.342603;2.106509
@@ -4464,10 +4430,6 @@ S;Gran Via (pl. Europa - Amadeu Torner) (D);41.355863;2.124307
 S;Gran Via (pl. Europa - av. Joan Carles I);41.357254;2.125998
 S;Centre Comercial Gran Via 2;41.359377;2.128932
 S;Gran Via (Bloc Cerdà);41.361665;2.132083
-S;Ciutat de la Justícia (Gran Via - c. Radi);41.3637;2.134476
-S;Gran Via - c. Química;41.365774;2.137126
-S;ctra. Sta.Creu Calafell (pl. Europa) (D);41.336237;2.046278
-S;ctra.Sta.Creu Calafell (Hospital Comarcal) (D);41.33933;2.047799
 S;c. Rubió i Ors (pl. Quatre Camins);41.35552;2.066882
 S;c. Rubió i Ors - c. Almirall Vierna;41.352545;2.07106
 S;c. Rubió i Ors - c. Sant Isidre;41.352599;2.073573
@@ -4487,18 +4449,56 @@ S;c. Santa Eulàlia - c. Can Pujadas;41.365442;2.118847
 S;c. Santa Eulàlia - c. Àngel Guimerà;41.366532;2.123603
 S;c. Santa Eulàlia - c. Jacint Verdaguer;41.367147;2.12808
 S;c. Santa Eulàlia - Riera Blanca (D);41.36794;2.131057
+S;Ciutat de la Justícia (Gran Via - c. Radi);41.3637;2.134476
+S;Gran Via - c. Química;41.365774;2.137126
 S;Gran Via (Parc de la Campana);41.367449;2.139287
 S;Gran Via - c. Trajà;41.369539;2.141966
 S;Gran Via - c. Santa Dorotea;41.371684;2.144872
 S;av. Paral·lel - pl. Espanya parada bus;41.374907;2.150934
-L;902;ctra. Sta.Creu de Calafell (Parc del Calamot);Olesa de Bonesvalls-Begues-Gavà - La Hispano de Fuente en Segures, SA (HIFE)
+L;902;cruïlla Can Mitjans;Olesa de Bonesvalls-Begues-Gavà - La Hispano de Fuente en Segures, SA (HIFE)
+S;ctra. Sta.Creu de Calafell (Parc del Calamot);41.29729;2.002025
+S;ctra. Sta.Creu de Calafell - c. Progrés;41.29957;2.004479
+S;ctra. Sta.Creu de Calafell (c. Salamanca);41.301195;2.006323
+S;ctra. Sta.Creu de Calafell - rbla. Lluc;41.304482;2.009543
+S;Riera de Sant Llorenç - av. Gavà;41.306473;2.008558
+S;Riera de Sant Llorenç (Can Cellerès);41.307856;2.00598
+S;av. Generalitat (Hospital) (D);41.311278;2.016345
+S;rbla. Pompeu Fabra (pl. Batista i Roca);41.308612;2.003873
+S;rbla. Pompeu Fabra - av. Joan XXIII;41.310191;2.002077
+S;rbla. Pompeu Fabra (pl. Amadeu Vives);41.311036;1.997715
+S;rbla. Pompeu Fabra - c. Joan I;41.310689;1.994561
+S;av. Eramprunyà - c. Joan Carles I;41.308482;1.991539
+S;Ermita Mare de Déu de Bruguers (A);41.314789;1.961826
+S;av. Torres Vilaró - c. Rectoria;41.327868;1.94355
+S;av. Torres Vilaró - c. Puigllançada (A);41.32848;1.935641
+S;c. Baronia d'Eramprunyà - av. Torres Vilaró;41.329253;1.930574
+S;c. Ferran Muñoz - c. Bosc;41.33072;1.926606
+S;c. Ferran Muñoz (Església);41.331746;1.922634
+S;c. Ferran Muñoz (Bombers);41.332785;1.919115
+S;c. Nord - c. Jaume Petit;41.334871;1.917814
+S;c. Santa Eulàlia - c. Esports (zona esportiva);41.336141;1.919562
+S;c. Tarragona (Residència Novaurora);41.337281;1.915959
+S;c. Jaume Petit - c. Barcelona;41.336257;1.916246
+S;c. València - c. Jimeno Navarro;41.33542;1.915845
+S;c. Sant Eudald - c. Prat de Llobregat;41.334443;1.914431
+S;c. Sant Eudald - c. Cal Frare;41.334917;1.911153
+S;c. Sant Eudald - c. Indústria;41.334486;1.907524
+S;c. Sant Eudald - c. València;41.335031;1.906159
+S;Begues Park (ctra.) (A) MB0199;41.337048;1.900376
+S;Begues Park (Sadurní - Ebre) MB0201;41.340339;1.900211
 S;Begues Park (av. Sadurní - Tajo);41.342867;1.901358
-S;Begues Park (Sots-tinent Aguilar - Ebre);41.339989;1.902771
-S;Begues Park (Sots-tinent Aguilar - ctra.);41.337407;1.900282
+S;urb. Can Xacó (A);41.346347;1.850891
+S;av. Hospital - ctra. Begues (A);41.347036;1.846767
+S;pl. Creu - c. Raval, 2 parada bus MB0151;41.352679;1.850409
+S;cruïlla Can Mitjans;41.349206;1.817385
+L;902;ctra. Sta.Creu de Calafell (Parc del Calamot);Olesa de Bonesvalls-Begues-Gavà - La Hispano de Fuente en Segures, SA (HIFE)
 S;cruïlla Can Mitjans;41.349206;1.817385
 S;pl. Creu - c. Raval, 2 parada bus MB0151;41.352679;1.850409
 S;av. Hospital - ctra. Begues (D) MB0152;41.347075;1.846689
 S;urb. Can Xacó (D) MB0150;41.346243;1.850865
+S;Begues Park (av. Sadurní - Tajo);41.342867;1.901358
+S;Begues Park (Sots-tinent Aguilar - Ebre);41.339989;1.902771
+S;Begues Park (Sots-tinent Aguilar - ctra.);41.337407;1.900282
 S;Begues Park (ctra.) (D) MB0198;41.336971;1.900322
 S;Camí Ral (IES Begues);41.335282;1.905085
 S;Camí Ral (Barri Campamà) MB0200;41.333998;1.907371
@@ -4544,9 +4544,6 @@ S;Gran Via (Can Tries);41.354945;2.121964
 S;Gran Via - av. Mare de Déu de Bellvitge;41.346208;2.110248
 S;Hospital de Bellvitge (rtda.Feixa Llarga) PNL;41.34335;2.105101
 S;Autovia de Castelldefels - c. Major (A);41.333995;2.090887
-S;ctra. el Prat (Tradisa) (A);41.331988;2.071866
-S;ctra. el Prat - c. Saragossa;41.334881;2.051162
-S;ctra. el Prat - c. Salines;41.335208;2.047896
 S;Ciutat de la Justícia (av. Carrilet);41.365375;2.132032
 S;c. Santa Eulàlia - Riera Blanca (A);41.367947;2.130799
 S;c. Santa Eulàlia - av. Metro;41.367038;2.12625
@@ -4565,6 +4562,9 @@ S;ctra. l'Hospitalet - Camí del Quitllet;41.354819;2.082159
 S;av. Alps (Tanatori);41.355054;2.077781
 S;c. General Prim - ctra. Esplugues;41.356259;2.071683
 S;ctra. Sant Boi - c. Dr.Martí i Julià;41.35574;2.065121
+S;ctra. el Prat (Tradisa) (A);41.331988;2.071866
+S;ctra. el Prat - c. Saragossa;41.334881;2.051162
+S;ctra. el Prat - c. Salines;41.335208;2.047896
 S;ctra.Sta.Creu Calafell (Hospital Comarcal) (A);41.340515;2.047759
 S;ctra. Sta.Creu Calafell - c. Francesc Macià;41.337924;2.046528
 S;ctra. Sta.Creu Calafell (pl. Europa) (A);41.334688;2.045189
@@ -4619,25 +4619,6 @@ S;Gran Via Corts Catalanes;41.373975;2.14809
 S;Gran Via - Comte Borrell;41.381635;2.158036
 S;Pl Universitat;41.38607;2.16397
 S;Pl. Catalunya - Andana Central;41.387491;2.170699
-L;A1;Barcelona Sant Andreu (estació d'autobusos);Sabadell-Barberà del Vallès-Barcelona - Marfina Bus, SA
-S;av. Matadepera - c. de les Palmeres;41.572251;2.081215
-S;Ca n'Oriac (pl. Pi) (D);41.567696;2.087846
-S;Estació del Nord (c. Berenguer el Gran) (D);41.561512;2.095787
-S;Gran Via (Mercat Creu Alta);41.560706;2.102074
-S;Gran Via davant Hospital Taulí;41.556563;2.109144
-S;pl. Antoni Llonch (estació d'autobusos) PNL;41.546969;2.115378
-S;av. Barberà - c. Tetuan (Baixador) PNL;41.538295;2.113041
-S;av. Barberà - c. Dr. Pujades;41.532633;2.115773
-S;pl. Creu de Barberà (D);41.52743;2.118539
-S;ctra. Barcelona, 339 - c. Nàpols parada bus Mercadona;41.524035;2.1218
-S;ctra.Barcelona - c.Marquesos Barberà (benzinera);41.520228;2.124536
-S;ctra. Barcelona N-150 - c. Escultor Llimona parada bus;41.517016;2.126077
-S;ctra. Barcelona - c. Girona;41.511274;2.130253
-S;av. Meridiana - c. s'Agaró;41.448176;2.18793
-S;av. Meridiana - av. Rio de Janeiro;41.443061;2.18625
-S;Can Dragó;41.432539;2.182719
-S;av. Meridiana - c. Felip II (Sagrera);41.419973;2.186735
-S;Barcelona Sant Andreu (estació d'autobusos);41.431401;2.183053
 L;A1;Torrent Merdanç (Ajuntament);Urbà de Lliçà d'Amunt: Palaudàries - Empresa Sagalés, SA
 S;c. Estany Travessany - c. Estanys Montmalús;41.595627;2.193693
 S;c. Estany Banyoles - c. Estany Meranges;41.597274;2.194152
@@ -4690,6 +4671,25 @@ S;Gran Via - ctra. Prats de Lluçanès;41.561464;2.100801
 S;Estació del Nord (c. Berenguer el Gran) (A);41.561978;2.095445
 S;Ca n'Oriac (pl. Pi - av. Matadepera) (A);41.568136;2.087448
 S;av. Matadepera - c. Mercè Rodoreda;41.571274;2.083003
+L;A1;av. Meridiana - c. Felip II (Sagrera);Sabadell-Barberà del Vallès-Barcelona - Marfina Bus, SA
+S;av. Matadepera - c. de les Palmeres;41.572251;2.081215
+S;Ca n'Oriac (pl. Pi) (D);41.567696;2.087846
+S;Estació del Nord (c. Berenguer el Gran) (D);41.561512;2.095787
+S;Gran Via (Mercat Creu Alta);41.560706;2.102074
+S;Gran Via davant Hospital Taulí;41.556563;2.109144
+S;pl. Antoni Llonch (estació d'autobusos) PNL;41.546969;2.115378
+S;av. Barberà - c. Tetuan (Baixador) PNL;41.538295;2.113041
+S;av. Barberà - c. Dr. Pujades;41.532633;2.115773
+S;pl. Creu de Barberà (D);41.52743;2.118539
+S;ctra. Barcelona, 339 - c. Nàpols parada bus Mercadona;41.524035;2.1218
+S;ctra.Barcelona - c.Marquesos Barberà (benzinera);41.520228;2.124536
+S;ctra. Barcelona N-150 - c. Escultor Llimona parada bus;41.517016;2.126077
+S;ctra. Barcelona - c. Girona;41.511274;2.130253
+S;av. Meridiana - c. s'Agaró;41.448176;2.18793
+S;av. Meridiana - av. Rio de Janeiro;41.443061;2.18625
+S;Can Dragó;41.432539;2.182719
+S;Barcelona Sant Andreu (estació d'autobusos);41.431401;2.183053
+S;av. Meridiana - c. Felip II (Sagrera);41.419973;2.186735
 L;A1;c. Estany Travessany - c. Estanys Montmalús;Urbà de Lliçà d'Amunt: Palaudàries - Empresa Sagalés, SA
 S;Torrent Merdanç (Ajuntament);41.608752;2.239623
 S;Torrent Merdanç (IES);41.60863;2.242357
@@ -4698,7 +4698,6 @@ S;c. Pau Claris - c. Sala Ambrós;41.606853;2.241101
 S;c. Francesc Macià - c. Baronia de Montbui;41.606676;2.23844
 S;Ermita de Sant Baldiri (A);41.606534;2.235081
 S;Camí de Palaudàries - c. Marià Fortuny;41.607474;2.226834
-S;c. Ramon Llull - c. Domènech i Montaner;41.60457;2.219671
 S;c. Marià Fortuny - c. Ramon Casas (A);41.610244;2.225579
 S;c. Marià Fortuny - c. Puig i Cadafalch (A);41.611373;2.22372
 S;c. Marià Fortuny - c. Antoni Gaudí (A);41.612465;2.222448
@@ -4706,6 +4705,7 @@ S;c. Antoni Gaudí (Patinòdrom) (A);41.611799;2.219777
 S;c. Domènech i Montaner - c. Antoni Gaudí;41.610411;2.217633
 S;c. Domènech i Montaner - c. Juli Garreta;41.606679;2.219138
 S;c. Domènech i Montaner - c. Ramon Llull (D);41.604795;2.219837
+S;c. Ramon Llull - c. Domènech i Montaner;41.60457;2.219671
 S;c. Ramon Llull (Atlantis) (A);41.604116;2.216061
 S;c. Ramon LLull - c. Costa i Llobera;41.602085;2.213514
 S;pg. Sant Valerià - c. Joan Alcover;41.600332;2.211059
@@ -5264,8 +5264,8 @@ S;Canelones - Rbla. de França;41.456753;2.21933
 S;Pl. Barri Llatí;41.454997;2.217353
 S;Beethoven - Sicília;41.45252;2.216676
 S;Metro Fondo;41.45158;2.218686
-S;Verdi - Mozart;41.452287;2.22075
 S;Metro Fondo;41.451134;2.218752
+S;Verdi - Mozart;41.452287;2.22075
 S;Pl. Rellotge;41.450484;2.219718
 S;Liszt - Beethoven;41.449934;2.221305
 S;La Pau / Lloreda;41.450665;2.224235
@@ -5319,8 +5319,8 @@ S;Metro Can Zam;41.457518;2.198494
 S;Parc Moragues;41.457145;2.201958
 S;Institut Les Vinyes;41.457889;2.204222
 S;Mercat Singuerlín;41.458871;2.204944
-S;Cúbics;41.456686;2.206468
 S;Mercat Singuerlín;41.458428;2.205553
+S;Cúbics;41.456686;2.206468
 S;Pallaresa - Francesc Macià;41.455262;2.204448
 S;Camp Antonio Amorós;41.452582;2.200777
 S;Pg. Salzereda - Barri Riu Nord;41.45122;2.201234
@@ -5773,8 +5773,8 @@ S;Estadi Municipal;41.454746;2.237153
 S;Av. Puigfred;41.453892;2.23463
 S;Nova Lloreda;41.451804;2.232144
 S;Can Cabanyes;41.449471;2.234319
-S;Turó d'en Caritg;41.444499;2.231835
 S;Salvador Espriu;41.446995;2.2329
+S;Turó d'en Caritg;41.444499;2.231835
 S;Màgic Badalona;41.4441;2.230019
 S;Grup Verge de la Salut;41.44408;2.226071
 S;Metro La Salut;41.442361;2.223946
@@ -5979,10 +5979,10 @@ S;Edith Llaurador;41.48532;2.267814
 S;Barri Gosch;41.487588;2.266129
 S;Poliesportiu;41.490862;2.261548
 L;B3;Llefià;Llefià-Pomar/Les Guixeres - DIREXIS TUSGSAL
-S;Les Guixeres;41.46345;2.254776
 S;Cementiri de Sant Pere;41.468487;2.257797
 S;Alella - Calella;41.467995;2.253368
 S;Alella - El Masnou;41.466171;2.253802
+S;Les Guixeres;41.46345;2.254776
 S;Rotonda de Pomar;41.466127;2.254229
 S;Calella - El Masnou;41.467354;2.254438
 S;Pomar de Dalt;41.46956;2.252223
@@ -6052,7 +6052,6 @@ S;Pl. Bac de Roda;41.462156;2.248302
 S;Mercat de Pomar;41.464045;2.250478
 S;Pl. Pomar;41.465122;2.250931
 S;Rotonda de Pomar;41.465557;2.253442
-S;Les Guixeres;41.46345;2.254776
 S;Rotonda de Pomar;41.466127;2.254229
 S;Calella - El Masnou;41.467354;2.254438
 S;Camí dels Xiprers - Cementiri;41.467632;2.255687
@@ -6060,6 +6059,7 @@ S;Cementiri de Sant Pere;41.468487;2.257797
 S;Alella - Calella;41.467995;2.253368
 S;Alella - El Masnou;41.466171;2.253802
 S;Rotonda de Pomar;41.466127;2.254229
+S;Les Guixeres;41.46345;2.254776
 L;B3;av. Barberà - c. Tetuan (Baixador) PNL;Sabadell - Matadepera (les Pedritxes) - Marfina Bus, SA
 S;les Pedritxes (pl. Hoquei);41.617687;2.003562
 S;av. Rocafort - Canal de l'Estret;41.620387;2.004779
@@ -6296,8 +6296,8 @@ S;ctra. Barcelona - c. Girona;41.511274;2.130253
 S;ctra.Barcelona (CAP la Farigola);41.496939;2.14294
 S;ctra. Barcelona - c. Sant Quintí;41.493999;2.147052
 S;av. Primavera - les Fontetes (A);41.491325;2.145882
-S;Serraperera (Espanya - Roma) MNG;41.495061;2.13031
 S;c. Lluís Companys - c. Altimira (Ajuntament);41.490171;2.141201
+S;Serraperera (Espanya - Roma) MNG;41.495061;2.13031
 S;c. Anselm Clavé - c. Sant Enric;41.488519;2.133967
 S;av. Flor de Maig - c. Àguila;41.488725;2.131968
 S;av. Flor de Maig - c. Sant Jeroni (D);41.484554;2.132471
@@ -6307,13 +6307,13 @@ S;Montflorit (c. Valldaura);41.477561;2.129771
 S;Can Coll (Àrea de Lleure) (D);41.473815;2.128161
 S;Patronat la Flor de Maig;41.466936;2.122818
 L;B4;c. dels Infants - c. Porto parada bus davant Escola Las Seguidillas;Badia del Vallès-Barberà del V.-Cerdanyola del V. - Marfina Bus, SA
-S;Serraperera (Espanya - Roma) MNG;41.495061;2.13031
 S;Patronat la Flor de Maig;41.466936;2.122818
 S;Can Coll (Àrea de Lleure) (A);41.473795;2.128317
 S;Montflorit (c. Valldaura);41.477561;2.129771
 S;Montflorit (Flor de Maig - Provença) (A);41.478844;2.131099
 S;Montflorit (Ca n'Oliver) (A);41.481912;2.132783
 S;av. Flor de Maig - c. Sant Jeroni (A);41.484541;2.132543
+S;Serraperera (Espanya - Roma) MNG;41.495061;2.13031
 S;av. Primavera - c. Mont parada bus;41.486841;2.139025
 S;plaça Marconi;41.488471;2.142522
 S;av. Primavera - les Fontetes (D) PD MNG;41.491289;2.146011
@@ -6744,11 +6744,11 @@ S;Circumval·lació - Urà;41.445927;2.219308
 S;Circumval·lació - Sant Pasqual;41.447596;2.221309
 S;Rellotge - Liszt;41.448903;2.22024
 S;Liszt - Beethoven;41.449934;2.221305
-S;Av. Mònaco;41.452869;2.221885
-S;Metro Fondo;41.452066;2.219844
 S;Pl. Rellotge;41.449868;2.218364
 S;Dalmau - Rbla. Fondo;41.451224;2.217474
 S;Metro Fondo;41.45158;2.218686
+S;Av. Mònaco;41.452869;2.221885
+S;Metro Fondo;41.452066;2.219844
 S;Sicília - Verdi;41.452726;2.217012
 S;Rbla. St. Sebastià - Dr. Pagès;41.450967;2.214785
 S;Escola Serra de Marina;41.451655;2.213324
@@ -7282,11 +7282,11 @@ S;Sant Feliu del Racó (pl.Miquel Pont) (A) MB0348;41.623004;2.068097
 S;Aire-sol A-B;41.620575;2.07638
 S;Aire-sol C;41.618054;2.080964
 S;Capella de Montserrat;41.613384;2.084284
-S;ctra. Sabadell - c. Alfons Gubern;41.609422;2.083946
-S;ctra. Sabadell (Can Carner);41.603339;2.085576
 S;c. Barcelona - c. Girona (Castellar);41.612389;2.086617
+S;ctra. Sabadell - c. Alfons Gubern;41.609422;2.083946
 S;c. Barcelona (Camp de Futbol);41.6092;2.087777
 S;c. Barcelona, 125 (pl. Europa);41.606294;2.088754
+S;ctra. Sabadell (Can Carner);41.603339;2.085576
 S;c. Osona - c. Conca de Barberà;41.601335;2.086893
 S;Pla de la Bruguera (ctra.Sabadell - Bages) (D);41.595458;2.087563
 S;la Llanera (D);41.570624;2.096604
@@ -7733,11 +7733,11 @@ S;Av. Constitució - Albert Einstein;41.2818;1.981256
 S;Pl. Colom - Juan de la Cierva;41.283797;1.98387
 S;Pl. Colom - Manuel Girona;41.284677;1.983748
 S;Pl. Joan XXIII;41.28587;1.981294
-S;Rambla de Blas Infante;41.28717;1.97864
-S;Camp Can Vinader;41.288096;1.976434
 S;Centre Cívic Frederic Mompou;41.285661;1.979696
+S;Rambla de Blas Infante;41.28717;1.97864
 S;Castell;41.285228;1.974906
 S;Ctra. La Sentiu sentit Can Roca;41.287527;1.973038
+S;Camp Can Vinader;41.288096;1.976434
 S;Agustina d'Aragó - Murillo;41.289738;1.975789
 S;Giralda - Corts de Cadis;41.289438;1.978597
 S;Giralda - Ramón y Cajal;41.290348;1.980164
@@ -7817,13 +7817,13 @@ S;Av. Can Campanyà - Indústria;41.481786;1.986642
 S;Av. Roures - Ptge. Pi;41.486057;1.984662
 S;Av. Taronger - Pg. Eucaliptus;41.49142;1.98369
 S;Pl. Albereda;41.487754;1.985698
-S;Marinada - Gregal;41.468421;1.982892
 S;Cementiri;41.480875;1.982181
 S;Pl. Lluís Companys;41.478053;1.982312
 S;Ajuntament;41.476344;1.982423
 S;Els Costals;41.47473;1.982896
 S;Castell del Ben Viure;41.472466;1.982029
 S;Ca n'Amat;41.470366;1.984418
+S;Marinada - Gregal;41.468421;1.982892
 L;CS4;El Canyet / Santa Teresita;Nucli urbà - El Canyet / Santa Teresita - DIREXIS TGO
 S;Cementiri;41.480875;1.982181
 S;Pl. Lluís Companys;41.478053;1.982312
@@ -7838,12 +7838,12 @@ S;Trepadella;41.467383;1.986269
 S;Polígon Santa Rita - Benzinera;41.463874;1.99022
 S;El Canyet;41.45494;1.998843
 L;CS4;Nucli urbà;Nucli urbà - El Canyet / Santa Teresita - DIREXIS TGO
-S;Marinada - Tramuntana;41.466699;1.983946
-S;Marinada - Gregal;41.468359;1.983147
 S;El Canyet;41.45494;1.998843
 S;El Canyet;41.455098;1.998942
 S;Polígon Santa Rita - Benzinera;41.46392;1.990791
 S;Romaní;41.467714;1.986953
+S;Marinada - Tramuntana;41.466699;1.983946
+S;Marinada - Gregal;41.468359;1.983147
 S;Ca n'Amat;41.470018;1.984416
 S;Castell del Ben Viure;41.472475;1.982158
 S;Els Costals;41.474804;1.982995
@@ -7920,12 +7920,6 @@ S;Escoleta - Pere Calders;41.50599;2.1028
 S;CC. Educació - FTI;41.505662;2.105624
 S;Turó de Sant Pau;41.508575;2.093434
 S;Ctra. Sabadell - Jeroni Martí;41.508464;2.090643
-S;Ctra. Bellaterra - Montseny;41.504304;2.088635
-S;Pl. Pi - FGC Bellaterra;41.501083;2.090243
-S;Av. Bertomeu - Camí Font de la Bonaigua;41.499257;2.087749
-S;Av. Bertomeu - Pintor Fortuny;41.497301;2.086881
-S;Pl. Greco;41.496221;2.088655
-S;Lleó XIII - Ctra. Bellaterra;41.493208;2.093867
 S;Pin i Soler;41.506957;2.087066
 S;Pl. Mare de Déu de Montserrat;41.506434;2.080004
 S;Camí Antic de Sant Cugat - Mestre Nicolau;41.501224;2.079969
@@ -7934,15 +7928,21 @@ S;Terranova - Av. Bertomeu;41.49753;2.086441
 S;Av. Bertomeu - Camí Font de la Bonaigua;41.499342;2.087804
 S;Pl. Pi - FGC Bellaterra;41.501029;2.090403
 S;Ctra. Bellaterra - Montseny;41.504263;2.08879
-L;CV2;La Farigola;La Farigola-Bellaterra - Moventis (Cerdanyola)
+S;Ctra. Bellaterra - Montseny;41.504304;2.088635
+S;Pl. Pi - FGC Bellaterra;41.501083;2.090243
+S;Av. Bertomeu - Camí Font de la Bonaigua;41.499257;2.087749
+S;Av. Bertomeu - Pintor Fortuny;41.497301;2.086881
+S;Pl. Greco;41.496221;2.088655
 S;Lleó XIII - Ctra. Bellaterra;41.493208;2.093867
-S;Pl. Greco;41.496286;2.088736
-S;Av. Bertomeu - Pintor Fortuny;41.497373;2.086928
+L;CV2;La Farigola;La Farigola-Bellaterra - Moventis (Cerdanyola)
 S;Pin i Soler;41.506957;2.087066
 S;Pl. Mare de Déu de Montserrat;41.506434;2.080004
 S;Camí Antic de Sant Cugat - Mestre Nicolau;41.501224;2.079969
 S;Camí Antic de Sant Cugat - Terranova;41.497991;2.080949
 S;Terranova - Av. Bertomeu;41.49753;2.086441
+S;Lleó XIII - Ctra. Bellaterra;41.493208;2.093867
+S;Pl. Greco;41.496286;2.088736
+S;Av. Bertomeu - Pintor Fortuny;41.497373;2.086928
 S;Av. Bertomeu - Camí Font de la Bonaigua;41.499342;2.087804
 S;Pl. Pi - FGC Bellaterra;41.501029;2.090403
 S;Ctra. Bellaterra - Montseny;41.504263;2.08879
@@ -8487,10 +8487,10 @@ S;Parc del Canigó;41.386631;2.081765
 S;La Miranda;41.387459;2.083462
 S;Batista i Roca - Picalques;41.387934;2.083492
 S;Batista i Roca - Bruc;41.388227;2.082344
-S;Sant Josep;41.38705;2.07938
 S;Can Biosca;41.389922;2.080918
 S;Can Candeler;41.389737;2.079285
 S;Can Candeler - Salut;41.388799;2.077905
+S;Sant Josep;41.38705;2.07938
 S;Sant Josep - Can Candeler;41.387906;2.07595
 S;Passeig Muntanya;41.387608;2.074171
 S;Jutjats de Pau;41.385092;2.073006
@@ -8611,7 +8611,6 @@ S;c. Dr. Trueta - av. Mancomunitats MB0218;41.47298;1.917022
 S;Centre Penitenciari Can Brians 2;41.47212;1.880065
 S;Centre Penitenciari Can Brians 1;41.468633;1.882207
 L;L0092;Barcelona Nord (estació d'autobusos);Barcelona - eth Pònt de Rei - SA Alsina Graells de Auto Transportes
-S;Sta. Maria de Montmagastrell (av. Catalunya, 1);41.72041;1.107186
 S;Eth Pònt de Rei (ctra. N-230, pk 186,9) (D);42.846026;0.733144
 S;Pontaut (ctra. N-230, pk 185,5) (D);42.834222;0.730016
 S;Les (c. St. Jaume, 11);42.809842;0.709366
@@ -8656,6 +8655,7 @@ S;Artesa de Segre (c. Carretera d'Agramunt, 70-72);41.893181;1.047373
 S;Montclar (ctra. C-14, pk 97) (D);41.846953;1.05801
 S;Mafet (ctra. C-14, pk 91,5) (D);41.803023;1.080924
 S;Agramunt;41.784578;1.094977
+S;Sta. Maria de Montmagastrell (av. Catalunya, 1);41.72041;1.107186
 S;Sta. Maria de Montmagastrell (C-14, pk 81,2) (D);41.718596;1.122468
 S;Claravalls (ctra. C-14, pk 79,3) (D);41.702033;1.124419
 S;Altet (pl. Església);41.683261;1.142133
@@ -8676,8 +8676,8 @@ S;Riudovelles (L310, pk 8,1) (A);41.713463;1.191724
 S;La Figuerosa (L310, pk 5,2) (D);41.69444;1.169507
 S;Altet (pl. Església);41.683261;1.142133
 S;Claravalls (ctra. C-14, pk 79,3) (A);41.70216;1.124595
-S;Sta. Maria de Montmagastrell (av. Catalunya, 1);41.72041;1.107186
 S;Sta. Maria de Montmagastrell (C-14, pk 81,2) (A);41.718644;1.122671
+S;Sta. Maria de Montmagastrell (av. Catalunya, 1);41.72041;1.107186
 S;Agramunt;41.784578;1.094977
 S;Mafet (ctra. C-14, pk 91,5) (A);41.803906;1.080392
 S;Montclar (ctra. C-14, pk 97) (A);41.847437;1.057579
@@ -8731,9 +8731,9 @@ S;Mollerussa (estació d'autobusos);41.632192;0.896496
 S;el Codís (Big Ben) (A);41.630152;0.905993
 S;Golmés (c. de la Carretera, 12);41.632138;0.932181
 S;Bellpuig (av. de Lleida, 53);41.631929;1.011144
-S;Escola d'Art Ondara (pl. Centenari);41.645486;1.135642
 S;Anglesola (ctra. C-53, pk 116,9) (D);41.659506;1.083714
 S;Vilagrassa (ctra. N-II, pk 504,5) (A);41.647291;1.108091
+S;Escola d'Art Ondara (pl. Centenari);41.645486;1.135642
 S;Tàrrega (estació d'autobusos);41.645944;1.141415
 S;Cervera (estació d'autobusos);41.673725;1.273924
 S;Vergós (N-IIa, pk 521,380) (A);41.664994;1.300606
@@ -8788,10 +8788,10 @@ S;Bellpuig (av. de Lleida, 26);41.632116;1.011424
 S;Golmés (c. de la Carretera);41.632223;0.932175
 S;el Codís (Big Ben) (D);41.630003;0.90624
 S;Mollerussa (estació d'autobusos);41.632192;0.896496
-S;Lleida (Avinguda de l'Estudi General, 3);41.60916;0.624678
 S;Fondarella (ctra. N-IIa, pk 483,9) (D);41.629727;0.880459
 S;Sidamon (ctra. NIIa, pk 480,2) (D);41.628403;0.831214
 S;Bell-lloc d'Urgell (ctra. NIIa, pk 475,8) (D);41.629634;0.781643
+S;Lleida (Avinguda de l'Estudi General, 3);41.60916;0.624678
 S;Estació d'autobusos de Lleida;41.620751;0.631543
 L;L0110;Barcelona Sants (estació d'autobusos);Barcelona - Monestir de Montserrat - Autocares Julià, SL
 S;Monestir de Montserrat;41.594754;1.840767
@@ -8868,7 +8868,6 @@ S;La Seu d'Urgell (estació d'autobusos);42.359777;1.459813
 S;Anserall (ctra. C-145, pk 2,3) (A);42.377656;1.457178
 S;La Farga de Moles (ctra. N-145, pk 8,9) (A);42.430359;1.466859
 L;L0134;Aeroport del Prat T-2;Barcelona-Costa Brava - SARFA SL
-S;PALAFRUGELL, CAP;41.912028;3.16445
 S;Av. Girona canto Pz. Les Escoles;42.122624;3.131746
 S;Bellcaire d'Empordà;42.078203;3.098526
 S;parada bus C-31 Km351,9 sentit Torroella;42.049503;3.105814
@@ -8877,6 +8876,7 @@ S;C/ l'Abeurador, 35;41.969688;3.146556
 S;Mas Patoxas sentit Begur;41.955173;3.1574
 S;GI-653 KM-3,2 Canto C/Josep Pla;41.950885;3.169722
 S;Begur Centre sentit Palafrugell;41.952451;3.206316
+S;PALAFRUGELL, CAP;41.912028;3.16445
 S;Palafrugell estació busos;41.915852;3.158248
 S;C-31 Av. Catalunya s/n;41.90695;3.146681
 S;Palamós estació d'autobusos;41.854787;3.126745
@@ -8906,12 +8906,12 @@ S;Sant Antoni de Calonge;41.848717;3.106032
 S;Palamós estació d'autobusos;41.854787;3.126745
 S;C-31 Av. Catalunya;41.906869;3.147031
 S;Palafrugell estació busos;41.915852;3.158248
-S;Estació d'Autobusos la Bisbal d'Empordà;41.96271;3.033942
 S;PALAFRUGELL, CAP;41.912028;3.16445
 S;Begur Centre sentit Pals;41.952738;3.206091
 S;GI-653 KM-3,2;41.951044;3.169937
 S;Camping Mas Patoxas sentit Pals;41.955065;3.157737
 S;C/ l'Abeurador, 35;41.969688;3.146556
+S;Estació d'Autobusos la Bisbal d'Empordà;41.96271;3.033942
 S;Estació d'autobusos de Torroella de Montgrí;42.041841;3.13036
 S;Ullà sentit Verges;42.049641;3.105703
 S;Parada bus (carretera l'Escala);42.078164;3.098681
@@ -8962,10 +8962,10 @@ S;Balneari (pg.Mn.Miquel Piera-Fonda Fangara);41.562684;1.258272
 S;el Balneari de Vallfogona;41.562759;1.258271
 S;Molí d'Albió (cruïlla Segura);41.562273;1.272876
 S;cruïlla Albió;41.561415;1.286872
-S;Llorac;41.558238;1.30801
 S;cruïlla Segura;41.542905;1.269409
 S;Ctra. de Rocafort - C. Raval (marquesina);41.51645;1.291854
 S;Ctra. TV-2244, 17 (marquesina);41.54284;1.300954
+S;Llorac;41.558238;1.30801
 S;la Cirera (cruïlla Savallà);41.545954;1.324755
 S;Rauric;41.541986;1.358725
 S;c. Sant Vicenç - c. Progrés;41.53127;1.381551
@@ -9073,7 +9073,6 @@ S;la Ral;42.2812;2.36822
 S;la Colònia Estabanell;42.29472;2.35923
 S;Camprodon (estació d'autobusos);42.30973;2.3652
 L;L0208;c. Tarragona, 129;Camprodon - Barcelona - Transports Elèctrics Interurbans, SA -TEISA-
-S;Hospital;42.222321;2.167077
 S;Camprodon (estació d'autobusos);42.30973;2.3652
 S;la Colònia Estabanell;42.29472;2.35923
 S;la Ral;42.2812;2.36822
@@ -9083,6 +9082,7 @@ S;Sant Joan de les Abadesses (N);42.234202;2.287618
 S;Cal Gat;42.227585;2.260247
 S;Rivamala;42.22113;2.23436
 S;Rama;42.21968;2.22961
+S;Hospital;42.222321;2.167077
 S;Ripoll (estació d'autobusos);42.197024;2.195049
 S;cruïlla Colònia la Farga de Bebié;42.131875;2.204099
 S;ctra. Ribes - c. Sant Boi (Ca la Maca) (D);42.109042;2.208151
@@ -9125,6 +9125,48 @@ S;Can Mossarro (c. Aries - c. Pegasus);41.531697;1.73527
 S;Can Mossarro (ctra.Capellades - Can Debot);41.536243;1.733407
 S;Vallbonica (ctra.Capellades - Xaloc) MB0499;41.529934;1.718758
 S;c. Fossar - rda. Capelló MB0489;41.532306;1.687893
+L;L0225;Barcelona Nord (estació d'autobusos);La Pobla de Lillet-Berga-Manresa-Barcelona - SA Alsina Graells de Auto Transportes
+S;ctra. Ripoll (Pont) (D);42.244774;1.975472
+S;c. Raval - av. Salarich;42.251052;1.864498
+S;Sant Llorenç prop Bagà;42.235046;1.876322
+S;c. Comerç (antiga estació) (D);42.231002;1.877948
+S;el Collet (D);42.220177;1.870836
+S;la Rodonella MB0591;42.164386;1.855557
+S;Sant Jordi de Cercs (D);42.151436;1.857032
+S;ctra. Ribes (pl. Diputació) MB0592;42.146076;1.86127
+S;Passeig de la Pau;42.101073;1.843882
+S;Cal Rosal (D) MB0627;42.071464;1.870167
+S;la Plana d'Avià (D) MB0662;42.0518;1.872933
+S;l'Ametlla de Casserres (D) MB0594;42.046543;1.874613
+S;Gironella (estació d'autobusos);42.035277;1.880216
+S;Cal Bassacs (D);42.020088;1.88347
+S;Viladomiu Vell (D) MB0581;42.011785;1.88414
+S;Viladomiu Nou (ctra.) (D) MB0630;42.0056;1.883019
+S;el Guixaró (D) MB0633;41.9956;1.885537
+S;Cal Prat (D) MB0634;41.987491;1.884733
+S;c. Llobregat - pg. Via (D);41.975053;1.879545
+S;Antiga Estació - c. Nou de Baix MB0657;41.965162;1.881298
+S;Cal Marçal (D);41.958071;1.880985
+S;Can Vidal (D) MB0624;41.94558;1.879806
+S;Cal Riera (D) MB0622;41.933406;1.876354
+S;la Granota (D);41.920527;1.883753
+S;l'Ametlla de Merola (D);41.909172;1.879829
+S;Navàs (estació d'autobusos);41.901812;1.878711
+S;Cal Nosa (D);41.89652;1.878771
+S;ctra. Moià (pl. Llobregat) (D);41.861807;1.873844
+S;Vilafruns (D) MB0568;41.845741;1.877826
+S;Torre d'en Roca;41.83392;1.877033
+S;c. Estació - Pont Pere Otger (D);41.822906;1.893749
+S;Barri de l'Estació (D) MB0563;41.817916;1.896132
+S;la Botjosa (cruïlla Cabrianes) (D) MB0566;41.805289;1.89695
+S;Manresa (estació d'autobusos);41.731776;1.833327
+S;plaça Valldaura;41.724174;1.821725
+S;av. Diagonal - av. Dr. Marañón (Zona Univ.);41.384221;2.111537
+S;Via Augusta - rda. Gral. Mitre (Tres Torres);41.397708;2.132068
+S;av. Diagonal - c. Villarroel (Francesc Macià);41.393098;2.146308
+S;c. Muntaner - c. Còrsega;41.391089;2.153436
+S;Gran Via, 618 - c. Balmes (marq. urbana);41.387724;2.166135
+S;Barcelona Nord (estació d'autobusos);41.394014;2.18225
 L;L0225;ctra. Ripoll (Pont) (A);La Pobla de Lillet-Berga-Manresa-Barcelona - SA Alsina Graells de Auto Transportes
 S;Barcelona Nord (estació d'autobusos);41.394014;2.18225
 S;pg. Gràcia, 36 - c. Diputació (marq. urbana);41.390921;2.166596
@@ -9166,48 +9208,6 @@ S;Sant Llorenç prop Bagà;42.235046;1.876322
 S;Terradelles MB0588;42.237988;1.87547
 S;c. Raval - av. Salarich;42.251052;1.864498
 S;ctra. Ripoll (Pont) (A);42.243412;1.973256
-L;L0225;plaça Valldaura;La Pobla de Lillet-Berga-Manresa-Barcelona - SA Alsina Graells de Auto Transportes
-S;ctra. Ripoll (Pont) (D);42.244774;1.975472
-S;c. Raval - av. Salarich;42.251052;1.864498
-S;Sant Llorenç prop Bagà;42.235046;1.876322
-S;c. Comerç (antiga estació) (D);42.231002;1.877948
-S;el Collet (D);42.220177;1.870836
-S;la Rodonella MB0591;42.164386;1.855557
-S;Sant Jordi de Cercs (D);42.151436;1.857032
-S;ctra. Ribes (pl. Diputació) MB0592;42.146076;1.86127
-S;Passeig de la Pau;42.101073;1.843882
-S;Cal Rosal (D) MB0627;42.071464;1.870167
-S;la Plana d'Avià (D) MB0662;42.0518;1.872933
-S;l'Ametlla de Casserres (D) MB0594;42.046543;1.874613
-S;Gironella (estació d'autobusos);42.035277;1.880216
-S;Cal Bassacs (D);42.020088;1.88347
-S;Viladomiu Vell (D) MB0581;42.011785;1.88414
-S;Viladomiu Nou (ctra.) (D) MB0630;42.0056;1.883019
-S;el Guixaró (D) MB0633;41.9956;1.885537
-S;Cal Prat (D) MB0634;41.987491;1.884733
-S;c. Llobregat - pg. Via (D);41.975053;1.879545
-S;Antiga Estació - c. Nou de Baix MB0657;41.965162;1.881298
-S;Cal Marçal (D);41.958071;1.880985
-S;Can Vidal (D) MB0624;41.94558;1.879806
-S;Cal Riera (D) MB0622;41.933406;1.876354
-S;la Granota (D);41.920527;1.883753
-S;l'Ametlla de Merola (D);41.909172;1.879829
-S;Navàs (estació d'autobusos);41.901812;1.878711
-S;Cal Nosa (D);41.89652;1.878771
-S;ctra. Moià (pl. Llobregat) (D);41.861807;1.873844
-S;Vilafruns (D) MB0568;41.845741;1.877826
-S;Torre d'en Roca;41.83392;1.877033
-S;c. Estació - Pont Pere Otger (D);41.822906;1.893749
-S;Barri de l'Estació (D) MB0563;41.817916;1.896132
-S;la Botjosa (cruïlla Cabrianes) (D) MB0566;41.805289;1.89695
-S;Via Augusta - rda. Gral. Mitre (Tres Torres);41.397708;2.132068
-S;av. Diagonal - av. Dr. Marañón (Zona Univ.);41.384221;2.111537
-S;av. Diagonal - c. Villarroel (Francesc Macià);41.393098;2.146308
-S;c. Muntaner - c. Còrsega;41.391089;2.153436
-S;Gran Via, 618 - c. Balmes (marq. urbana);41.387724;2.166135
-S;Barcelona Nord (estació d'autobusos);41.394014;2.18225
-S;Manresa (estació d'autobusos);41.731776;1.833327
-S;plaça Valldaura;41.724174;1.821725
 L;L0256;Barcelona Sants (estació d'autobusos);Coma-ruga - el Vendrell - Barcelona - La Hispano Igualadina, SL
 S;C.Englantina-C.Primavera (marq. cruïlla Coma-ruga);41.189659;1.519641
 S;Av. Palfuriana(davant Pl.Charly Rivel-St.Salvador);41.183066;1.534693
@@ -9271,13 +9271,13 @@ S;el Bruc Residencial - av. Barcelona, 7(A) MB0134;41.56927;1.798652
 S;el Bruc del Mig (A) MB0458;41.578526;1.780783
 S;Montserrat Parc - c. L'Hostal - c. Igualada MB0461;41.603229;1.739417
 L;L0268;av. Mancomunitats (Ambulatori) (D);El Bruc (Montserrat Park)-Esparreguera-Martorell - La Hispano Igualadina, SL
-S;av. Centenari (CEIP la Salut) MB0246;41.567377;1.825576
 S;Montserrat Parc - c. L'Hostal - c. Igualada MB0461;41.603229;1.739417
 S;Monument al Timbaler (D) MB0460;41.583407;1.777684
 S;el Bruc del Mig, 55 Can Cases (D) MB0459;41.580509;1.780016
 S;el Bruc de Baix (pl. Racó) MB0101;41.576528;1.782687
 S;el Bruc Residencial (Benzinera) (D);41.568746;1.798812
 S;Can Dalmases (av.Montserrat) MB0243;41.56644;1.809211
+S;av. Centenari (CEIP la Salut) MB0246;41.567377;1.825576
 S;Font del Còdol (av.Montserrat - Postes);41.562619;1.813882
 S;Font del Còdol (les Illes) MB0244;41.561508;1.815822
 S;les Ginesteres (av. Núria) MB0245;41.562166;1.82332
@@ -9429,9 +9429,9 @@ S;el Bruc de Baix (Celler Pascual);41.574955;1.786777
 S;el Bruc de Baix (Can Marquès);41.573265;1.790116
 S;el Bruc Residencial (Benzinera) (D);41.568746;1.798812
 S;Can Dalmases (av.Montserrat) MB0243;41.56644;1.809211
+S;Font del Còdol (av.Montserrat - Postes);41.562619;1.813882
 S;Font del Còdol (les Illes) MB0244;41.561508;1.815822
 S;les Ginesteres (av. Núria) MB0245;41.562166;1.82332
-S;Font del Còdol (av.Montserrat - Postes);41.562619;1.813882
 S;av. Centenari - pg. la Fumada MB0247;41.567438;1.826566
 S;la Fumada (pg.Llonganies - c.Hostal Vell);41.564466;1.829326
 S;rtda. Can Comelles (D) MB0242;41.544265;1.863103
@@ -9480,12 +9480,12 @@ S;el Bruc del Mig (A) MB0458;41.578526;1.780783
 S;Monument al Timbaler (A);41.583457;1.777792
 S;c. del Bruc de Dalt;41.588459;1.773332
 S;Hotel del Bruc;41.594354;1.768559
-S;Montserrat Parc - c. L'Hostal - c. Igualada MB0461;41.603229;1.739417
 S;Benzinera del Bruc (A);41.593626;1.751351
+S;Montserrat Parc - c. L'Hostal - c. Igualada MB0461;41.603229;1.739417
 S;Castellolí (A) MB0462;41.599689;1.700649
 S;Cal Marino MB0464;41.595815;1.691099
-S;pol. ind. Gavarreres;41.578245;1.64546
 S;Aeròdrom d'Òdena (ctra.);41.592323;1.648493
+S;pol. ind. Gavarreres;41.578245;1.64546
 S;Pla de la Masia (av. Madrid) (A);41.578534;1.640498
 S;Igualada (estació d'autobusos) PNL;41.577555;1.631197
 S;pg. Verdaguer (Jutjats);41.579802;1.625129
@@ -9831,15 +9831,15 @@ L;L0420;Barcelona Sants (estació d'autobusos);la Selva del Camp-Valls-Vilafranc
 S;Valls (Portal Nou);41.282029;1.246495
 S;Valls (estació d'autobusos);41.285877;1.253433
 S;Av. Verdaguer - Pl. Nova (marquesina sentit Valls);41.294516;1.306228
-S;El Vendrell (estació d'autobusos) sentit Tarragona;41.218569;1.536219
-S;Av. dels Herois de 1808, 84;41.265575;1.604555
 S;Cruïlla Quadtre Carreteres (Pol. Ind. Bràfim-Alió);41.290926;1.348982
 S;C. Ciutat de Valls-C-51 (marquesina sentit Valls);41.281988;1.400446
 S;Av. Juncosa - Av. Europa (marquesina - El Mirador);41.294135;1.426429
 S;TV-2401 - Camí Vell (marquesina - la Juncosa);41.314381;1.45312
 S;La Bisbal del Penedès (C/ Francesc Macià, 3);41.277179;1.489874
+S;El Vendrell (estació d'autobusos) sentit Tarragona;41.218569;1.536219
 S;C. dels Jocs Olímpics - T-240;41.281474;1.544981
 S;Pl. de la Vila davant Ajuntament (marquesina);41.283021;1.553744
+S;Av. dels Herois de 1808, 84;41.265575;1.604555
 S;TP-2124 - Mare de Déu del Priorat (marquesina);41.279484;1.584
 S;Lletger (c/ El Raval, 1);41.294133;1.5784
 S;C. de Rovira, 45 (marquesina - Cornudella);41.30035;1.571266
@@ -9853,7 +9853,7 @@ S;av. Diagonal - pl. Maria Cristina (Caixabanc);41.387648;2.125676
 S;c. Numància (Illa Diagonal);41.388849;2.133177
 S;c. Numància - c. Berlín;41.382771;2.13946
 S;Barcelona Sants (estació d'autobusos);41.379573;2.138315
-L;L0420;Valls (Portal Nou);la Selva del Camp-Valls-Vilafranca-Barcelona - La Hispano Igualadina, SL
+L;L0420;C-14 - cruïlla accés la Selva (marquesina);la Selva del Camp-Valls-Vilafranca-Barcelona - La Hispano Igualadina, SL
 S;Barcelona Sants (estació d'autobusos);41.379573;2.138315
 S;c. Entença - av. Josep Tarradellas;41.386145;2.142057
 S;av. Diagonal - c. Dr. Fleming PNL;41.390569;2.135839
@@ -9861,16 +9861,16 @@ S;av. Diagonal,670 (pl. Maria Cristina) PD;41.388164;2.126429
 S;av. Diagonal,686 - Palau Reial (boca Metro) PD;41.386323;2.118943
 S;av. Diagonal - Fac. Empresarials (Zona Univ.) PD;41.384847;2.11317
 S;Vilafranca del Penedès (estació d'autobusos);41.3416;1.701853
-S;Av. dels Herois de 1808, 97 (marquesina);41.265937;1.605054
-S;El Vendrell (estació d'autobusos) sentit Tarragona;41.218569;1.536219
 S;la Múnia (Ajuntament);41.326649;1.618375
 S;cruïlla les Cases Noves de Cal Marquès;41.320039;1.600604
 S;Sant Jaume dels Domenys (Plaça de Joan Roig, 1);41.300417;1.559344
 S;Cornudella (c/ Rovira, 41);41.300284;1.57117
 S;Lletger (c/ El Raval, 1);41.294133;1.5784
 S;TP-2124 - Mare de Déu del Priorat (marquesina);41.279484;1.584
+S;Av. dels Herois de 1808, 97 (marquesina);41.265937;1.605054
 S;Pl. de la Vila davant Ajuntament (marquesina);41.283021;1.553744
 S;C. dels Jocs Olímpics - T-240;41.281474;1.544981
+S;El Vendrell (estació d'autobusos) sentit Tarragona;41.218569;1.536219
 S;La Bisbal del Penedès (C/ Francesc Macià, 3);41.277179;1.489874
 S;TV-2401 - Camí Vell (marquesina - la Juncosa);41.314381;1.45312
 S;Av. Juncosa - Av. Europa (marquesina - El Mirador);41.294135;1.426429
@@ -9878,22 +9878,22 @@ S;C. Ciutat de Valls-C-51 (marquesina sentit Valls);41.281988;1.400446
 S;Cruïlla Quadtre Carreteres (Pol. Ind. Bràfim-Alió);41.290926;1.348982
 S;Av. Verdaguer - Pl. Nova (marquesina sentit Valls);41.294516;1.306228
 S;Valls (estació d'autobusos);41.285877;1.253433
+S;Valls (Portal Nou);41.282029;1.246495
 S;av. Miquel Martí Pol (IES Fonts del Glorieta);41.260631;1.166937
 S;C-14 - cruïlla accés la Selva (marquesina);41.20593;1.146706
-S;Valls (Portal Nou);41.282029;1.246495
 L;L0422;Aeroport del Prat T-1;La Seu d'Urgell - Barcelona - SA Alsina Graells de Auto Transportes
 S;La Seu d'Urgell (estació d'autobusos);42.359777;1.459813
 S;Martinet (ctra. N-260, pk 203,9) (A);42.359823;1.696791
 S;Bellver de Cerdanya (av. Cerdanya, 26-30);42.370251;1.779447
 S;c. Raval - av. Salarich;42.251052;1.864498
 S;c. Comerç (antiga estació) (A) MB0589;42.23078;1.877827
-S;Av. Diagonal (Palau Reial - Fac. Biologia);41.385853;2.118715
-S;Barcelona Sants (estació d'autobusos);41.379573;2.138315
 S;Passeig de la Pau;42.101073;1.843882
 S;Navàs (estació d'autobusos);41.901812;1.878711
 S;c. Estació - Pont Pere Otger (A);41.823155;1.89339
+S;Av. Diagonal (Palau Reial - Fac. Biologia);41.385853;2.118715
 S;Via Augusta - rda. Gral. Mitre (Tres Torres);41.397708;2.132068
 S;av. Diagonal - av. Pau Casals (Francesc Macià);41.392452;2.143248
+S;Barcelona Sants (estació d'autobusos);41.379573;2.138315
 S;Gran Via, 618 - c. Balmes (marq. urbana);41.387724;2.166135
 S;Barcelona Nord (estació d'autobusos);41.394014;2.18225
 S;Aeroport del Prat T-1;41.287537;2.073077
@@ -10136,14 +10136,14 @@ L;L0547;Olot (estació d'autobusos);Olot - Vic - Barcelona (per Bracons) - Trans
 S;c. Tarragona, 129;41.377479;2.146369
 S;Gran Via - c. Roger de Llúria;41.390976;2.170403
 S;Vic (estació d'autobusos);41.93258;2.249373
-S;les Preses;42.145476;2.459143
 S;Polígon La Serra;42.12968;2.45028
+S;les Preses;42.145476;2.459143
 S;Olot (estació d'autobusos);42.180773;2.49153
 L;L0547;c. Tarragona, 129;Olot - Vic - Barcelona (per Bracons) - Transports Elèctrics Interurbans, SA -TEISA-
 S;Olot (estació d'autobusos);42.180773;2.49153
 S;les Preses;42.145476;2.459143
-S;plaça de Sant Fortià;42.050236;2.26239
 S;Polígon La Serra;42.12968;2.45028
+S;plaça de Sant Fortià;42.050236;2.26239
 S;Vic (estació d'autobusos);41.93258;2.249373
 S;c. d'Aragó, 271;41.392578;2.165252
 S;c. Tarragona, 129;41.377479;2.146369
@@ -10194,19 +10194,19 @@ S;Can Croset;41.383996;1.587008
 S;Cal Sisplau MB0191;41.389587;1.600055
 S;av. Josep Anselm Clavé - c. Font;41.386228;1.611274
 S;la Serra de Baix MB0192;41.383804;1.623202
+S;Can Sogues (D) MB0193;41.382529;1.635236
 S;Guardiola de Font-rubí;41.414144;1.650704
 S;Cal Semisó - Pont de Cal Xic MB0181;41.405838;1.659238
 S;Barri Bellver MB0180;41.394324;1.662059
 S;ctra. Guardiola - c. Figueretes MB0179;41.390034;1.66494
 S;carrer 10 - avinguda u MB0177;41.374054;1.686413
 S;carrer 5 - carrer 32 MB0178;41.369665;1.691182
-S;av. Pelegrina (Hospital Comarcal) (D);41.355177;1.70449
-S;Can Sogues (D) MB0193;41.382529;1.635236
 S;Can Lleó;41.370862;1.650653
 S;cruïlla Pla de Cavalls;41.362164;1.65939
 S;av. Diputació (Ajuntament);41.361254;1.669962
 S;l'Abaixador (D);41.358009;1.664069
 S;l'Agrícola (D) MB0196;41.354314;1.66873
+S;av. Pelegrina (Hospital Comarcal) (D);41.355177;1.70449
 S;Vilafranca del Penedès (estació d'autobusos);41.3416;1.701853
 S;Vilafranca del Penedès (estació d'autobusos);41.3416;1.701853
 S;Barcelona Sants (estació d'autobusos);41.379573;2.138315
@@ -10315,11 +10315,18 @@ S;av. Mare de Déu de Montserrat - c. la Parra (Ajuntament);41.449975;1.900121
 S;rbla. Bòbiles - c. Joan Maragall MB0219;41.477038;1.91514
 S;c. Urgell - c. París;41.390246;2.147608
 L;L0808;C. Joan Fuster (baixador Renfe - Port Aventura);Vilafranca - El Vendrell -Tarragona -Port Aventura - Autocars del Penedès, SA
-S;Pl. Francesc Macià (rotonda);41.182527;1.45507
+S;Vilafranca del Penedès (estació d'autobusos);41.3416;1.701853
+S;Parc Sant Salvador;41.341226;1.693882
+S;pol. ind. Estació de Mercaderies (A);41.332427;1.679643
+S;els Monjos (Catalunya - Sant Joan) (A);41.322261;1.664856
+S;els Monjos (Catalunya - Església) MB0174;41.320072;1.661672
+S;la Ràpita (A);41.310458;1.647948
+S;Camp Joliu (Cridabus);41.29053;1.617492
+S;BANYERES DEL PENEDÈS, Carretera, Avinguda Àngel Guimerà, 9b;41.27956;1.584072
 S;C. Pompeu Fabra (IES de l'Arboç);41.268448;1.596409
-S;C. Figuerola - Pl. de la Muntanyeta (marquesina);41.222207;1.440279
-S;Av. Catalunya-C. Priorat(pal parada Urb. La Vinya);41.213704;1.441871
-S;Av. Sant Jordi - C. Sant Isidre (marquesina);41.182863;1.455987
+S;Av. dels Herois de 1808, 97 (marquesina);41.265937;1.605054
+S;Pl. Catalunya - C. Santa Llúcia (marquesina);41.264799;1.599223
+S;la Gornal (N-340 - rbla.Penedès) (pal parada);41.253786;1.592932
 S;C. Vista Alegre - C. Roser (Urb. Baronia del Mar);41.216099;1.558337
 S;C. Llorenç - C. Sta.Eulàlia (Urb. Baronia del Mar);41.217244;1.563054
 S;C. Bellvei (Urb. Baronia del Mar);41.219889;1.565681
@@ -10330,34 +10337,27 @@ S;C. del Ter, 5 (urb. l'Oasi - marquesina urbana);41.217296;1.546618
 S;C. Margalló (La Muntanyeta-marq sentit Vendrell;41.221654;1.542009
 S;Pl. de l'Estació (marquesina urbana);41.189894;1.574897
 S;Ctra. de l'estació (Creu Roja);41.192513;1.57286
-S;Aqualeón (Parc Aquàtic);41.227716;1.488585
-S;BANYERES DEL PENEDÈS, Carretera, Avinguda Àngel Guimerà, 9b;41.27956;1.584072
-S;Vilafranca del Penedès (estació d'autobusos);41.3416;1.701853
-S;Parc Sant Salvador;41.341226;1.693882
-S;pol. ind. Estació de Mercaderies (A);41.332427;1.679643
-S;els Monjos (Catalunya - Sant Joan) (A);41.322261;1.664856
-S;els Monjos (Catalunya - Església) MB0174;41.320072;1.661672
-S;la Ràpita (A);41.310458;1.647948
-S;Camp Joliu (Cridabus);41.29053;1.617492
-S;Av. dels Herois de 1808, 97 (marquesina);41.265937;1.605054
-S;Pl. Catalunya - C. Santa Llúcia (marquesina);41.264799;1.599223
-S;la Gornal (N-340 - rbla.Penedès) (pal parada);41.253786;1.592932
 S;Av. Ntra.S. Assumpció-C. Martí i Pol (marquesina);41.23825;1.573697
+S;Aqualeón (Parc Aquàtic);41.227716;1.488585
+S;C. Figuerola - Pl. de la Muntanyeta (marquesina);41.222207;1.440279
+S;Av. Catalunya-C. Priorat(pal parada Urb. La Vinya);41.213704;1.441871
 S;Hospital Comarcal del Vendrell;41.227339;1.553215
 S;Ctra. Barcelona, 27 (Les Mates);41.224199;1.543351
 S;El Vendrell (estació d'autobusos) sentit Tarragona;41.218569;1.536219
 S;Ctra. St. Salvador (rotonda Castellers);41.2141;1.535139
+S;Ctra. de Tarragona, 4 (marq. Castellers);41.213836;1.534685
+S;Ctra. de Tarragona (marquesina - Urb. Torreblanca);41.196277;1.526678
 S;Av. Palfuriana (Esglèsia - St. Salvador);41.18385;1.54233
 S;Av. Palfuriana (Pl. Charly Rivel - St. Salvador);41.18312;1.534531
 S;Av.Palfuriana(davant Pl.Germans Trillas-Coma-ruga);41.181217;1.524434
 S;Av. Generalitat (Centre Cívic - Coma-ruga);41.184123;1.52176
-S;Ctra. de Tarragona, 4 (marq. Castellers);41.213836;1.534685
-S;Ctra. de Tarragona (marquesina - Urb. Torreblanca);41.196277;1.526678
 S;C.Englantina-C.Primavera (marq. cruïlla Coma-ruga);41.189659;1.519641
 S;N-340 (pal parada El Francàs - Masia);41.179989;1.501646
 S;Pl. Gala Placídia (marquesina-el Francàs);41.178918;1.488556
 S;Barà (Mas Roig);41.176904;1.476217
 S;N-340 Arc de Berà (marquesina-sentit Tarragona);41.173222;1.468576
+S;Av. Sant Jordi - C. Sant Isidre (marquesina);41.182863;1.455987
+S;Pl. Francesc Macià (rotonda);41.182527;1.45507
 S;C. Dante-C. Sòcrates(La Plana-marquesina);41.168948;1.457953
 S;N-340-Av. Catalunya (marquesina cruïlla Creixell);41.162427;1.440114
 S;C. d'Egara, 2 (pal parada);41.167242;1.439442
@@ -10365,10 +10365,10 @@ S;Av. Navarra - C. Pallars (marquesina);41.167771;1.437784
 S;Av. Juli Cèsar, 87 (pal parada - Racó del Cèsar);41.167013;1.433816
 S;N-340 - C. Punta del Banc (Marítima Residencial);41.159235;1.43441
 S;N-340a (Hostal Via Augusta);41.154257;1.426817
-S;Av.Comarq Catalanes-C.Molí Vent(IES Torredembarra);41.147171;1.400297
-S;Camí del Moro (IES Ramon Torre);41.150128;1.412772
 S;Ctra. Pobla de Montornés, 33 (Clarà);41.15127;1.416887
 S;Av. Miramar (enfront CEIP l'Antina);41.147524;1.414251
+S;Av.Comarq Catalanes-C.Molí Vent(IES Torredembarra);41.147171;1.400297
+S;Camí del Moro (IES Ramon Torre);41.150128;1.412772
 S;Pg. Miramar (marquesina Tropic);41.144731;1.407982
 S;Pg. Miramar, 137C - 141B (sentit Tarragona);41.142099;1.401794
 S;C. Marquès de Tamarit (sentit Tarragona);41.140906;1.380187
@@ -10407,16 +10407,16 @@ S;C. Figuerola - Pl. de la Muntanyeta (marquesina);41.222207;1.440279
 S;N-340 Arc de Berà (marquesina-sentit Barcelona);41.173458;1.469752
 S;Av. de la Platja, 45 (marquesina - El Pati);41.177477;1.483129
 S;N-340 (marquesina Francàs /Tenalla);41.178158;1.491101
+S;N-340 - C. Salmó (marquesina El Francàs - Masia);41.179693;1.5017
 S;N-340 - Cruïlla Coma-ruga (sentit Vendrell);41.18846;1.518623
 S;Av. Generalitat (enfront Centre Civic - Coma-ruga);41.184398;1.521496
 S;Av. Palfuriana (Pl. Germans Trillas-Coma-ruga);41.181159;1.524582
 S;Av. Palfuriana(davant Pl.Charly Rivel-St.Salvador);41.183066;1.534693
 S;Av. Palfuriana (enfront Esglèsia - St. Salvador);41.183764;1.542612
-S;Ctra. St.Salvador dir.Vendrell(rotonda Castellers);41.214093;1.535334
-S;N-340 - C. Salmó (marquesina El Francàs - Masia);41.179693;1.5017
 S;C. d'Englantina,5 (marquesina cruïlla Coma-ruga);41.189636;1.520386
 S;N-340 marquesina Kàrting Vendrell;41.199102;1.528297
 S;Ctra. de Tarragona, s/n (Castellers);41.213801;1.534873
+S;Ctra. St.Salvador dir.Vendrell(rotonda Castellers);41.214093;1.535334
 S;El Vendrell (estació d'autobusos) sentit Barcelona;41.218439;1.536418
 S;Ctra. Barcelona, 20 (Les Mates);41.224075;1.543322
 S;Hospital Comarcal del Vendrell;41.227339;1.553215
@@ -10525,10 +10525,10 @@ S;c. Major (pl. Riera);41.389212;1.934234
 S;c. Major - pg. Sant Lluís;41.3897;1.939554
 S;IES Vall d'Arús;41.388437;1.943641
 L;L1;c. Buenos Aires (CAP);Urbà de Corbera: Cases Pairals - Autocorb, SA
-S;rtda. Hans Christian Andersen;41.410428;1.925127
-S;c. Horts - c. Rafamans (D) MB0255;41.412344;1.928462
 S;c. Buenos Aires (CAP);41.415935;1.923081
 S;plaça Països Catalans;41.414577;1.923842
+S;rtda. Hans Christian Andersen;41.410428;1.925127
+S;c. Horts - c. Rafamans (D) MB0255;41.412344;1.928462
 S;plaça del Mil·lenari (D);41.412974;1.928222
 S;Pont de Can Rafael;41.41462;1.932273
 S;C/ La Pau - C/ Sant Antoni;41.415882;1.931526
@@ -10536,9 +10536,9 @@ S;c. la Pau - c. Lluís Guiamet (A);41.416035;1.92951
 S;av. la Pau (Ajuntament) (A);41.416006;1.927847
 S;c. Jaume Balmes - ctra. Barcelona;41.417679;1.930329
 S;Can Xorra (ctra.Barcelona - rotonda);41.417673;1.932197
-S;INS Corbera;41.419426;1.940254
 S;el Mirador (av. Can Montmany);41.418421;1.93666
 S;el Mirador (Institut);41.41929;1.940213
+S;INS Corbera;41.419426;1.940254
 S;av. Can Montmany - Gran Via Fontpineda;41.419865;1.945389
 S;Av. Can Montmany - Carrer 13;41.421189;1.949004
 S;av. Cases Pairals - c. Argentina;41.421873;1.957584
@@ -10812,7 +10812,6 @@ S;IES Montserrat Colomer - Av.Josep Llobet i Bonastre, s/n;41.496556;1.873296
 S;Casal de la Gent Gran;41.495659;1.87098
 S;c. Sant Joan, 15 (Jardinets - Casino);41.493555;1.871511
 L;L1365;Estació de Rodalies MB0681;T-BUS (SC) - La Hispano Llacunense, SL
-S;Urbanització Casablanca (c. Llorers) parada bus MB0161;41.424218;1.837108
 S;rbla. Bòbiles - c. Joan Maragall MB0219;41.477038;1.91514
 S;Hospital de Martorell (A);41.472282;1.920062
 S;av. Mancomunitats (Ambulatori) (A);41.472556;1.916634
@@ -10861,6 +10860,7 @@ S;c. Joan Sala - c. Diputació (Freixenet);41.420951;1.792865
 S;Estació de Rodalies de Sant Sadurní;41.42081;1.794368
 S;la Torre-ramona;41.422156;1.822102
 S;Casablanca (c. Moreres);41.424107;1.835686
+S;Urbanització Casablanca (c. Llorers) parada bus MB0161;41.424218;1.837108
 S;Martivell (av. Martivell) (D) MB0162;41.424765;1.842243
 S;Martivell (c.Hermenegild Almirall);41.424098;1.848031
 S;la Valenciana (D);41.430082;1.853341
@@ -10868,8 +10868,6 @@ S;Can Parenostres;41.43103;1.858471
 S;c. Vicenç Perelló - c. Sol MB0164;41.440041;1.866119
 S;Estació de Rodalies MB0681;41.44888;1.866423
 L;L1365;rbla. Bòbiles - c. Joan Maragall MB0219;T-BUS (SC) - La Hispano Llacunense, SL
-S;Can Canals (ctra. Sant Sadurní);41.471391;1.790208
-S;pl. Pont Romà (PuntBus);41.425428;1.790123
 S;c. Vicenç Perelló - c. Carme;41.440152;1.866035
 S;Can Parenostres;41.43103;1.858471
 S;la Valenciana (A);41.430233;1.852583
@@ -10879,12 +10877,14 @@ S;Urbanització Casablanca (c. Llorers) parada bus MB0161;41.424218;1.837108
 S;Casablanca (c. Moreres);41.424107;1.835686
 S;la Torre-ramona;41.422156;1.822102
 S;Estació de Rodalies de Sant Sadurní;41.42081;1.794368
+S;pl. Pont Romà (PuntBus);41.425428;1.790123
 S;Ca l'Arseni (rbla.Generalitat - Pi i Margall);41.424757;1.782976
 S;cruïlla Can Catassús;41.445059;1.787315
 S;Monistrol d'Anoia (TAD);41.447577;1.785872
-S;Can Benet de la Prua (TAD);41.461533;1.795422
 S;cruïlla Monistrol d'Anoia;41.44925;1.786189
 S;cruïlla Can Benet;41.45917;1.789038
+S;Can Benet de la Prua (TAD);41.461533;1.795422
+S;Can Canals (ctra. Sant Sadurní);41.471391;1.790208
 S;Can Quiseró MB0505;41.47834;1.792247
 S;el Grandet i el Portell;41.473155;1.791909
 S;el Torrentfondo MB0165;41.47232;1.811611
@@ -10998,10 +10998,10 @@ S;c. Sant Jaume (Mercat) MB0307;41.615978;2.659863
 S;c. Sant Jaume (pl. Roses) MB0304;41.619994;2.665887
 S;c. Garbí - pg. Costa Brava;41.622883;2.673478
 S;les Creus (c.Garbí - av. Tarongers);41.624858;2.679023
-S;c. Sant Joan (Església);41.629134;2.689914
 S;Passeig Maritim 33;41.619096;2.682874
 S;Passeig Maritim-Hotel Sorrabona;41.621147;2.689481
 S;c. de les Illes Canàries, 4;41.624894;2.698466
+S;c. Sant Joan (Església);41.629134;2.689914
 S;Illes Canàries-Sant Joan;41.630392;2.694935
 S;ctra. Barcelona (pl. Corretger) (A) MB0308 (sentit Malgrat);41.634359;2.707677
 S;Av del Mar-platja Les Caletes;41.631697;2.719588
@@ -11040,8 +11040,8 @@ S;Torrentó de Can Gelat - c. Marina;41.636888;2.722744
 S;av. Mar (Zona Hotelera);41.633455;2.721816
 S;Av del Mar-Av Residencial Santa Susanna;41.631654;2.71934
 S;ctra. Barcelona (pl. Corretger) (D) MB0311 (sentit Barcelona);41.634701;2.707538
-S;c. Riera (Església de Santa Maria);41.628794;2.688841
 S;Sant Joan-Sant Jordi;41.630618;2.694674
+S;c. Riera (Església de Santa Maria);41.628794;2.688841
 S;c. de les Illes Canàries, 4;41.624894;2.698466
 S;Hotel Sorrabona;41.621258;2.689428
 S;av. Tarongers - pg. Marítim;41.619182;2.682685
@@ -11124,11 +11124,11 @@ S;c. Numància (Illa Diagonal);41.388849;2.133177
 S;Palau Reial;41.386068;2.117733
 S;C-31 (marquesina Gavà) sentit Tarragona;41.272206;2.038391
 S;Accès AP-7 (marquesina intercanviador);40.754997;0.600181
-S;C-42 Casablanca (marquesina Campredó dir.Tortosa);40.76634;0.559966
-S;Tortosa (estació d'autobusos);40.805758;0.521586
 S;N-235 direcció l'Aldea (marquesina);40.750454;0.613923
 S;N-235 (enfront marquesina Cambra Arrossera);40.748363;0.622456
 S;Pl. Doctor Maymó (marquesina) Hostal dels Alls;40.742376;0.612714
+S;C-42 Casablanca (marquesina Campredó dir.Tortosa);40.76634;0.559966
+S;Tortosa (estació d'autobusos);40.805758;0.521586
 S;Amposta (estació d'autobusos);40.70687;0.571962
 S;C. Sant Joaquim (terminal d'autobusos);40.622111;0.590558
 S;N340a Camping Alfacs (marquesina dir. Alcanar);40.595685;0.570371
@@ -11136,14 +11136,14 @@ S;N340a Urb. La Dorada (dir. Alcanar);40.577974;0.55057
 S;C. Monturiol, 2 Les Cases d'Alcanar;40.554028;0.529354
 S;Av. Catalunya, 55 (marquesina);40.541543;0.480842
 L;L1620;Universitat Autònoma de Barcelona (Bellaterra);Alcanar - La Ràpita - Barcelona i Tortosa - Barcelona - La Hispano de Fuente en Segures, SA (HIFE)
-S;Tortosa (estació d'autobusos);40.805758;0.521586
-S;Campredó sentit l'Aldea (marquesina);40.766767;0.557984
 S;Av. Catalunya, 55 (marquesina);40.541543;0.480842
 S;C. Monturiol, 2 Les Cases d'Alcanar;40.554028;0.529354
 S;N340a Urb. La Dorada (dir. Sant Carles);40.577737;0.550401
 S;N340a Camping Alfacs (marquesina dir.Sant Carles);40.595024;0.569866
 S;C. Sant Joaquim (terminal d'autobusos);40.622111;0.590558
 S;Amposta (estació d'autobusos);40.70687;0.571962
+S;Tortosa (estació d'autobusos);40.805758;0.521586
+S;Campredó sentit l'Aldea (marquesina);40.766767;0.557984
 S;Av. Catalunya, 122 (marq. urbana) Hostal dels Alls;40.742413;0.613175
 S;N-235 (marquesina Cambra Arrossera sentit Tortosa);40.748477;0.622579
 S;N-235 direcció Tortosa (marquesina);40.750758;0.613604
@@ -11224,11 +11224,11 @@ S;cruïlla Ibersol (D);41.209163;1.686779
 S;C. Pelegrí Ballester - Pl. Pobles de Espanya;41.221928;1.721394
 S;Vilanova i la Geltrú (estació d'autobusos);41.220381;1.730516
 L;L1715;av. Diagonal - c. Villarroel (Francesc Macià);Les Roquetes-Sitges-St. Pere Ribes-BCN (Diagonal) - Cintoi Bus, SL
-S;pl. Catalunya - c. Bisbe Aguilera;41.2589;1.773289
-S;ctra. Sitges - c. Sagrada Família parada bus;41.256962;1.77804
 S;les Roquetes (Miguel Servet,96 - Magallanes);41.227011;1.74338
 S;les Roquetes (av.Catalunya - Mas d'en Serra);41.23003;1.74482
 S;Vilanoveta (rbla.Garraf - pl.Industrial) (A);41.237198;1.753999
+S;pl. Catalunya - c. Bisbe Aguilera;41.2589;1.773289
+S;ctra. Sitges - c. Sagrada Família parada bus;41.256962;1.77804
 S;Rocamar C-246 (cruïlla càmping el Garrofer);41.23407;1.78082
 S;el Vinyet (pg.Vilanova - c.Joaquim Miró) (D);41.233361;1.791189
 S;av. Sofia, 45 - c. Dr. Roig i Raventós;41.237529;1.801373
@@ -11248,13 +11248,13 @@ S;av. Diagonal (pl. Pius XII);41.386955;2.12157
 S;av. Diagonal,686 - Palau Reial (boca Metro) PD;41.386323;2.118943
 S;av. Diagonal - Fac. Empresarials (Zona Univ.) PD;41.384847;2.11317
 S;av. Diagonal (Parc de Cervantes);41.383624;2.108382
-S;pl. Catalunya - c. Bisbe Aguilera;41.2589;1.773289
-S;ctra. Sitges - c. Sagrada Família parada bus;41.256962;1.77804
 S;pg. Vilafranca (Parc Can Robert);41.2399;1.80629
 S;av. Sofia, 45 - c. Dr. Roig i Raventós;41.237529;1.801373
 S;el Vinyet (pg.Vilanova - c.Joaquim Miró) (A);41.233269;1.7905
 S;Càmping Sitges (A);41.232364;1.785973
 S;Rocamar C-246 (cruïlla càmping el Garrofer);41.23407;1.78082
+S;pl. Catalunya - c. Bisbe Aguilera;41.2589;1.773289
+S;ctra. Sitges - c. Sagrada Família parada bus;41.256962;1.77804
 S;Vilanoveta (rbla.Garraf - pl.Industrial) (D);41.2366;1.752299
 S;les Roquetes (av.Catalunya - Foix);41.230322;1.744459
 S;les Roquetes (Miguel Servet,96 - Magallanes);41.227011;1.74338
@@ -11264,11 +11264,11 @@ S;c. Numància (Illa Diagonal);41.388849;2.133177
 S;Av. Diagonal, 686 (Palau Reial - boca metro);41.386486;2.118083
 S;Aeroport del Prat T-1;41.287537;2.073077
 S;Accès AP-7 (marquesina intercanviador);40.754997;0.600181
-S;Campredó sentit l'Aldea (marquesina);40.766767;0.557984
-S;Tortosa (estació d'autobusos);40.805758;0.521586
 S;N-235 direcció l'Aldea (marquesina);40.750454;0.613923
 S;N-235 (marquesina Cambra Arrossera sentit Tortosa);40.748477;0.622579
 S;Pl. Doctor Maymó (marquesina) Hostal dels Alls;40.742376;0.612714
+S;Campredó sentit l'Aldea (marquesina);40.766767;0.557984
+S;Tortosa (estació d'autobusos);40.805758;0.521586
 S;Amposta (estació d'autobusos);40.70687;0.571962
 S;C. Sant Joaquim (terminal d'autobusos);40.622111;0.590558
 S;N340a Camping Alfacs (marquesina dir. Alcanar);40.595685;0.570371
@@ -11276,14 +11276,14 @@ S;N340a Urb. La Dorada (dir. Alcanar);40.577974;0.55057
 S;C. Monturiol, 2 Les Cases d'Alcanar;40.554028;0.529354
 S;Av. Catalunya, 55 (marquesina);40.541543;0.480842
 L;L1732;UAB (Vila Nord) PNL;Terres de l'Ebre - UAB - La Hispano de Fuente en Segures, SA (HIFE)
-S;Tortosa (estació d'autobusos);40.805758;0.521586
-S;Campredó sentit l'Aldea (marquesina);40.766767;0.557984
 S;Av. Catalunya, 55 (marquesina);40.541543;0.480842
 S;C. Monturiol, 2 Les Cases d'Alcanar;40.554028;0.529354
 S;N340a Urb. La Dorada (dir. Sant Carles);40.577737;0.550401
 S;N340a Camping Alfacs (marquesina dir.Sant Carles);40.595024;0.569866
 S;C. Sant Joaquim (terminal d'autobusos);40.622111;0.590558
 S;Amposta (estació d'autobusos);40.70687;0.571962
+S;Tortosa (estació d'autobusos);40.805758;0.521586
+S;Campredó sentit l'Aldea (marquesina);40.766767;0.557984
 S;Av. Catalunya, 122 (marq. urbana) Hostal dels Alls;40.742413;0.613175
 S;N-235 (marquesina Cambra Arrossera sentit Tortosa);40.748477;0.622579
 S;N-235 direcció Tortosa (marquesina);40.750758;0.613604
@@ -11354,7 +11354,6 @@ S;pl. Espanya (Gran Via);41.374287;2.148519
 S;Gran Via - c. Urgell;41.381783;2.158258
 S;Gran Via - c. Aribau;41.38531;2.16282
 L;L1741;Vilanova i la Geltrú (estació d'autobusos);Vilanova i la Geltrú-Bellvitge-Barcelona - Cintoi Bus, SL
-S;Aeroport del Prat T-2;41.304118;2.078861
 S;Gran Via - c. Aribau;41.38531;2.16282
 S;c. Sepúlveda - c. Urgell;41.38093;2.15937
 S;pl. Espanya (ctra. la Bordeta) PNL;41.374418;2.14804
@@ -11363,6 +11362,7 @@ S;Ciutat de la Justícia (Gran Via - Juan Gris) PNL;41.363801;2.13381
 S;Gran Via - c. Natzaret (davant Gran Via 2);41.359787;2.128449
 S;Hospital de Bellvitge (rtda.Feixa Llarga) PNL;41.34335;2.105101
 S;Mas Blau (Hotel Tryp) (A);41.311215;2.065946
+S;Aeroport del Prat T-2;41.304118;2.078861
 S;Aeroport del Prat T-1;41.287537;2.073077
 S;Parc d'Ànecs (pl. Salvador Espriu);41.258289;1.776591
 S;pl. Catalunya - c. Bisbe Aguilera;41.2589;1.773289
@@ -11387,10 +11387,10 @@ S;c. Llobregat - pg. Via (D);41.975053;1.879545
 S;Navàs (estació d'autobusos);41.901812;1.878711
 S;ctra. Moià (pl. Llobregat) (D);41.861807;1.873844
 S;c. Estació - Pont Pere Otger (D);41.822906;1.893749
+S;UAB (FGC - Eix Central) (A);41.503862;2.103085
 S;Via Augusta - rda. Gral. Mitre (Tres Torres);41.397708;2.132068
 S;av. Diagonal - c. Villarroel (Francesc Macià);41.393098;2.146308
 S;Gran Via, 618 - c. Balmes (marq. urbana);41.387724;2.166135
-S;UAB (FGC - Eix Central) (A);41.503862;2.103085
 S;Barcelona Nord (estació d'autobusos);41.394014;2.18225
 L;L1824;Passeig de la Pau;Berga - Campus UAB - SA Alsina Graells de Auto Transportes
 S;Barcelona Nord (estació d'autobusos);41.394014;2.18225
@@ -11628,10 +11628,10 @@ S;Av. Electricitat - Sanfeliu;41.367953;2.088217
 S;Sant Gabriel - Sant Jordi;41.368444;2.085002
 S;Av. de Cornellà - Francesc Layret;41.371102;2.082506
 S;Milà i Pi - Av. de Cornellà;41.372637;2.082875
-S;Josep Argemí - Gaspar Fàbregas;41.374001;2.078795
 S;Av de Cornellà - Pl Sardana;41.372545;2.083934
 S;CAP Lluís Millet - Av. Isidre Martí;41.375397;2.083387
 S;Àngel Guimerà - Josep Argemí;41.37496;2.079636
+S;Josep Argemí - Gaspar Fàbregas;41.374001;2.078795
 S;Àngel Guimerà - Av. Baix Llobregat;41.372247;2.076884
 S;Llevant - Les Planes;41.370207;2.075006
 S;Av. de Barcelona - Extremadura;41.369216;2.072326
@@ -11874,10 +11874,10 @@ S;Hospital de Sant Antoni Abat (D);41.229783;1.722018
 S;Licorella (c. Mn. Joan Avinyó);41.20893;1.678781
 S;av. Catalunya - pg. Narcís Bardagí MB0144;41.20738;1.672961
 L;L2216;Estació de Mollet-Sant Fost - c. Bilbao MB0362;389.2 Sant Fost centre - La Conreria - Empresa Sagalés, SA
-S;c. Joaquim Blume - av. Aragó;41.511788;2.240941
 S;Seminari Menor Montalegre;41.492026;2.252167
 S;ctra. Conreria (Mas Corts) (A);41.500099;2.250851
 S;ctra. Conreria (Mas Llombard) (A);41.502316;2.246286
+S;c. Joaquim Blume - av. Aragó;41.511788;2.240941
 S;c. Severo Ochoa - c. Dr. Barraquer;41.512432;2.237526
 S;av. Aragó - c. Cerdanya;41.514719;2.243924
 S;av. Mauri - c. Ocells;41.515856;2.240511
@@ -12338,21 +12338,6 @@ S;Santa Agnès (Gaudí - Pau Casals) (A);41.5986;2.346736
 S;Santa Agnès (Gaudí-Camí de l'Ermita) MB0371;41.601147;2.348416
 S;pol. ind. Can Font de la Parera;41.60876;2.351943
 S;Centre Comercial La Roca Village;41.612764;2.345498
-L;L51;Estació de França Granollers-Marquesina B;TransGran: Granollers - la Roca Village - Empresa Sagalés, SA
-S;Centre Comercial La Roca Village;41.612764;2.345498
-S;pol. ind. Can Font de la Parera;41.60876;2.351943
-S;cruïlla Gasuacs (D);41.594753;2.342403
-S;ctra. Mataró - ctra. Cardedeu (D);41.591707;2.33868
-S;rbla.Mestre Torrents - c.Anselm Clavé MB0368;41.588071;2.325498
-S;rbla. Mestre Torrents (la Placeta);41.586469;2.324884
-S;c. Hermenegild Carrera, 13 (Zona Esportiva) MB0399;41.584732;2.323774
-S;plaça de l'Era MB0369;41.58605;2.324987
-S;c. Prat de la Riba (pl. Sant Jordi);41.588594;2.324099
-S;Pont de Can Colet - Can Borrell parada bus Anselm Clavé MB0367;41.591628;2.320351
-S;la Torreta (Costa Brava - Font del Cargol);41.600343;2.299809
-S;c. Josep Umbert - rbla. Tarradellas (D);41.605645;2.291147
-S;la Torreta (Costa Brava - Peix d'Or) MB0370;41.6001;2.300663
-S;Estació de França Granollers-Marquesina B;41.599665;2.2907
 L;L51;c. Buenos Aires - av. Sarrià;Barcelona (B.Aires)-St.Feliu de Llobregat - Soler i Sauret, SA
 S;c. Laureà Miró - c. Pou de Sant Pere;41.381014;2.044213
 S;c. Laureà Miró - ptge. Solà Sert;41.379339;2.048162
@@ -12393,6 +12378,21 @@ S;ctra. Sanson - ptge. Terrassa;41.388393;2.044733
 S;c. Laureà Miró - c. Indústria;41.386947;2.039562
 S;c. Laureà Miró - ptge. Narcís Monturiol;41.383012;2.042018
 S;c. Laureà Miró - c. Pou de Sant Pere;41.381014;2.044213
+L;L51;la Torreta (Costa Brava - Peix d'Or) MB0370;TransGran: Granollers - la Roca Village - Empresa Sagalés, SA
+S;Centre Comercial La Roca Village;41.612764;2.345498
+S;pol. ind. Can Font de la Parera;41.60876;2.351943
+S;cruïlla Gasuacs (D);41.594753;2.342403
+S;ctra. Mataró - ctra. Cardedeu (D);41.591707;2.33868
+S;rbla.Mestre Torrents - c.Anselm Clavé MB0368;41.588071;2.325498
+S;rbla. Mestre Torrents (la Placeta);41.586469;2.324884
+S;c. Hermenegild Carrera, 13 (Zona Esportiva) MB0399;41.584732;2.323774
+S;plaça de l'Era MB0369;41.58605;2.324987
+S;c. Prat de la Riba (pl. Sant Jordi);41.588594;2.324099
+S;Pont de Can Colet - Can Borrell parada bus Anselm Clavé MB0367;41.591628;2.320351
+S;la Torreta (Costa Brava - Font del Cargol);41.600343;2.299809
+S;c. Josep Umbert - rbla. Tarradellas (D);41.605645;2.291147
+S;Estació de França Granollers-Marquesina B;41.599665;2.2907
+S;la Torreta (Costa Brava - Peix d'Or) MB0370;41.6001;2.300663
 L;L52;Estació Granollers Centre-Marquesina C;TransGran: Sta.Agnès-la Roca-Granollers - Cingles Bus, SA
 S;pol. ind. Can Font de la Parera;41.60876;2.351943
 S;cruïlla Gasuacs (D);41.594753;2.342403
@@ -12922,7 +12922,6 @@ S;av. Diagonal (pl. Reina Maria Cristina);41.388461;2.127479
 S;av. Diagonal (Facultat d'Econòmiques);41.385632;2.116167
 S;av. Diagonal - Fac. Empresarials (Zona Univ.) PD;41.384847;2.11317
 S;av. Diagonal (Parc de Cervantes);41.383624;2.108382
-S;c. Pla - c. Ramón y Cajal (A);41.399225;2.025758
 S;ctra. Reial (edif. Walden 7) (A);41.379893;2.066724
 S;ctra. Reial - c. Blasco de Garay;41.379854;2.060817
 S;av. Montejurra - rbla. Castellbell;41.379619;2.053291
@@ -12934,6 +12933,7 @@ S;c. Laureà Miró - ctra. del Sanson;41.38685;2.040065
 S;c. Laureà Miró - c. Comerç (A);41.391086;2.037398
 S;c. Laureà Miró - c. Agricultura;41.39385;2.035769
 S;ctra. Barcelona - Camí Can Capellans;41.399101;2.031941
+S;c. Pla - c. Ramón y Cajal (A);41.399225;2.025758
 S;ctra. Barcelona - c. Ramón y Cajal (A);41.401674;2.029072
 S;av. Barcelona - Riera d'en Bonet;41.404756;2.02551
 S;av. Barcelona - c. Mariona (Parc Mariona);41.406794;2.023185
@@ -13170,9 +13170,9 @@ L;L64;c. Borrell - av. Josep Tarradellas;Barcelona (Francesc Macià) - Martorell
 S;pl. Mare Caterina Coromina;41.476256;1.915344
 S;c. Esparreguera - c. Gelida;41.473307;1.915242
 S;c. Dr. Trueta - av. Mancomunitats MB0218;41.47298;1.917022
-S;pl. Rosa dels Vents;41.475836;1.920561
 S;av. Mancomunitats (Ambulatori) (D);41.472416;1.916896
 S;Hospital de Martorell (D);41.472109;1.920481
+S;pl. Rosa dels Vents;41.475836;1.920561
 S;av. Fèlix Duran - av. Pau Claris;41.475656;1.921613
 S;av. Pau Claris - c. Montserrat (D) MB0220;41.475561;1.923672
 S;c. Mur - c. Sant Antoni;41.473594;1.927772
@@ -13262,9 +13262,9 @@ L;L65;ctra. Reial (edif. Walden 7) (D);Sant Just Desvern (Walden) - Martorell - 
 S;pl. Mare Caterina Coromina;41.476256;1.915344
 S;c. Esparreguera - c. Gelida;41.473307;1.915242
 S;c. Dr. Trueta - av. Mancomunitats MB0218;41.47298;1.917022
-S;pl. Rosa dels Vents;41.475836;1.920561
 S;av. Mancomunitats (Ambulatori) (D);41.472416;1.916896
 S;Hospital de Martorell (D);41.472109;1.920481
+S;pl. Rosa dels Vents;41.475836;1.920561
 S;av. Fèlix Duran - av. Pau Claris;41.475656;1.921613
 S;av. Pau Claris - c. Montserrat (D) MB0220;41.475561;1.923672
 S;c. Mur - c. Sant Antoni;41.473594;1.927772
@@ -13425,9 +13425,6 @@ S;Vilafranca del Penedès (estació d'autobusos);41.3416;1.701853
 S;Sant Miquel d'Olèrdola (D);41.321138;1.721794
 S;ctra Vilafranca (c. Romanguer);41.28426;1.723478
 S;ctra. Vilanova (Cal Xum) (D);41.281716;1.723215
-S;rbla. Sant Jordi, 4 - c. Creu de Xirivia;41.23002;1.729649
-S;rbla. Sant Jordi - c. Mare Isabel Ventosa (AIS Escola Sant Jordi);41.227765;1.730578
-S;rbla. Sant Jordi - av. Garraf;41.225373;1.732523
 S;urb. Vora-Sitges (D);41.286899;1.742126
 S;urb. Can Roca (ctra.);41.282737;1.751082
 S;pl. Catalunya - c. Mossèn Miret;41.258812;1.773016
@@ -13437,13 +13434,16 @@ S;pg. Vilanova - c. Anselm Clavé;41.235448;1.797622
 S;Camping Sitges (D);41.232301;1.784969
 S;urb. Rocamar (Camping Garrofer);41.234179;1.780958
 S;les Roquetes (av.Catalunya - Mas d'en Serra);41.23003;1.74482
-S;Calç - Multicinemes (Vila Lauren);41.241397;1.726486
 S;Pol Ind Masia d'en Notari - Masos;41.246475;1.718669
 S;Pol Ind Masia Notari - Borràs;41.244608;1.719694
 S;Calç;41.241912;1.724436
+S;Calç - Multicinemes (Vila Lauren);41.241397;1.726486
 S;Parc Comercial;41.23916;1.72694
 S;Av Vilafranca, 40;41.235188;1.726483
 S;Av Vilafranca / Ginesta;41.231496;1.72767
+S;rbla. Sant Jordi, 4 - c. Creu de Xirivia;41.23002;1.729649
+S;rbla. Sant Jordi - c. Mare Isabel Ventosa (AIS Escola Sant Jordi);41.227765;1.730578
+S;rbla. Sant Jordi - av. Garraf;41.225373;1.732523
 S;Pl. Moixiganga;41.229835;1.726005
 S;Pl. Casernes;41.228362;1.725258
 S;Sant Josep - Hospital;41.228665;1.723083
@@ -13551,6 +13551,14 @@ S;Pg. Marítim - Canàries;41.216723;1.733596
 S;Canàries - Immaculada Concepció;41.218294;1.73178
 S;Àncora - Mercat de Mar parada bus;41.219075;1.72995
 S;Pl Eduard Maristany;41.2206;1.730503
+S;Llibertat - Forn del Vidre;41.220409;1.728336
+S;rbla. Josep Tomàs Ventosa - rbla. Pau;41.221057;1.726677
+S;Llanza - CAP Jaume I;41.222464;1.724869
+S;Pl Soler i Gustems;41.223345;1.726975
+S;Unió - Providència;41.224246;1.728445
+S;Pl Pou;41.226932;1.727165
+S;Santa Magdalena;41.229268;1.728339
+S;Av Vilafranca - Cementiri;41.230962;1.727811
 S;rbla. Sant Jordi - av. Garraf;41.225373;1.732523
 S;rbla. Sant Jordi (Escola Sant Jordi);41.227809;1.73084
 S;rbla. Sant Jordi - c. Maria Mercè Marçal;41.230172;1.729894
@@ -13562,16 +13570,6 @@ S;Oasi (pg.Vilanova davant c.Sant Josep);41.238026;1.806
 S;pg. Vilafranca (Parc Can Robert);41.2399;1.80629
 S;Vallpineda (Pachà) (A);41.244912;1.80298
 S;pl. Catalunya - c. Bisbe Aguilera;41.2589;1.773289
-S;urb. Can Roca (ctra.);41.282737;1.751082
-S;urb. Vora-Sitges (A);41.287098;1.742095
-S;Llibertat - Forn del Vidre;41.220409;1.728336
-S;rbla. Josep Tomàs Ventosa - rbla. Pau;41.221057;1.726677
-S;Llanza - CAP Jaume I;41.222464;1.724869
-S;Pl Soler i Gustems;41.223345;1.726975
-S;Unió - Providència;41.224246;1.728445
-S;Pl Pou;41.226932;1.727165
-S;Santa Magdalena;41.229268;1.728339
-S;Av Vilafranca - Cementiri;41.230962;1.727811
 S;Av Vilafranca;41.234797;1.726714
 S;Parc Comercial;41.238879;1.7275
 S;Calç - Multicinemes (Vila Lauren);41.241397;1.726486
@@ -13579,6 +13577,8 @@ S;Calç;41.242;1.724454
 S;Pol Ind Masia d'en Notari - Borràs;41.244637;1.720187
 S;Pol Ind Masia d'en Notari - Masos;41.246475;1.718669
 S;Masia del Notari - Venca (A);41.244418;1.723781
+S;urb. Can Roca (ctra.);41.282737;1.751082
+S;urb. Vora-Sitges (A);41.287098;1.742095
 S;ctra. Vilafranca (benzinera);41.283648;1.723744
 S;ctra. Vilanova (Cal Xum) (A);41.281936;1.723557
 S;Sant Miquel d'Olèrdola (A) MB0171;41.321251;1.721741
@@ -14152,12 +14152,12 @@ S;Urbanització Vallpineda (pg. Fondat) parada bus (D);41.244059;1.796751
 S;Vallpineda (ctra.Sitges-Ramon Casas) MB0137;41.244913;1.79317
 S;pl. Catalunya - c. Mossèn Miret;41.258812;1.773016
 S;c. Carç - c. Ildefons Cerdà (A);41.259918;1.77685
-S;el Pont de Mas Mestre (A);41.29014;1.773249
 S;urb. Can Roca (ctra.);41.282737;1.751082
 S;Mas Mestre (Piscina) (A);41.283569;1.7552
 S;Mas Mestre (el Vinyet) (A);41.288782;1.760248
 S;Mas Mestre (c.Cóndor - rda.Ponent);41.29191;1.762753
 S;Mas Mestre (Torrent Miquela - c.Ós Blanc);41.290099;1.772199
+S;el Pont de Mas Mestre (A);41.29014;1.773249
 S;Can Milà (c.Verge - c.Àries);41.295698;1.780397
 S;Can Milà (c.Aquari - c.Verge);41.296905;1.7767
 S;Mas Milà (la Crivellera - Ambulatori);41.298341;1.779204
@@ -14211,9 +14211,9 @@ S;les Colines (rda. Ponent - Estrella);41.303472;1.768184
 S;les Colines (Via Làctia - Arc Sant Martí);41.303101;1.769698
 S;les Colines (Cal Fuster - Constel·lació) (D);41.30151;1.774723
 S;Mas Milà (la Crivellera - Ambulatori);41.298341;1.779204
-S;Pont de Mas Mestre (D);41.290175;1.773096
 S;Can Milà (c.Aquari - c.Verge);41.296905;1.7767
 S;Can Milà (c.Verge - c.Àries);41.295698;1.780397
+S;Pont de Mas Mestre (D);41.290175;1.773096
 S;Mas Mestre (Torrent Miquela - c.Ós Blanc);41.290099;1.772199
 S;Mas Mestre (c.Cóndor - rda.Ponent);41.29191;1.762753
 S;Mas Mestre (el Vinyet) (D);41.288809;1.760178
@@ -15225,27 +15225,26 @@ S;c. Pirineus - c. Cadí;41.511993;2.115288
 S;c. Pirineus - Glorieta d'Alió;41.508353;2.119895
 S;c. Urgell - rda. Catalunya (D);41.511143;2.122475
 S;rda. Est - pg. Dr. Moragas (D);41.513389;2.125323
-S;rda. Indústria (pl. Sardana) (A);41.515122;2.129304
 S;pg. Dr. Moragas (pl. Vila) (A);41.516263;2.12404
 S;c. Marquesos de Barberà (pl. Constitució) (A);41.520474;2.121845
 S;Via Sant Oleguer (Ca n'Amiguet) (A);41.524702;2.124127
 S;rda. Santa Maria - ptge. Can Gili (A);41.523477;2.127686
 S;pl. Josep Tarradellas (A);41.518705;2.13067
+S;rda. Indústria (pl. Sardana) (A);41.515122;2.129304
 S;rda. Santa Maria - rda. Indústria (A);41.516266;2.132287
 S;Baricentro;41.50785;2.136477
 S;av. Castell de Barberà (Depuradora) (A);41.514823;2.141017
 S;Castell de Barberà (Casal Santa Coloma) (A);41.518964;2.144925
 S;Torrent Tortuguer;41.512738;2.148981
 S;av. Torre Mateu - c. Bellveí;41.510559;2.15081
+S;av. Salvatella - av. Torre Mateu (A);41.512304;2.155453
 S;c. Mogoda - c. Bellveí;41.5152;2.152159
 S;av. Salvatella - av. Torre Mateu (D);41.511951;2.155231
 S;c. Cabanyes - av. Salvatella;41.510343;2.158276
-S;av. Salvatella - av. Torre Mateu (A);41.512304;2.155453
 S;av. Salvatella - c. Mogoda;41.515773;2.155479
 S;av. Salvatella - c. Gorgs Lladó;41.517989;2.154333
 S;Santiga (av. Arraona - rotonda);41.524369;2.148096
 L;LB1;pl. Espanya (Estació de Rodalies);Urbà de Barberà del Vallès - Marfina Bus, SA
-S;Baricentro;41.50785;2.136477
 S;Santiga (av. Arraona - rotonda);41.524369;2.148096
 S;Santiga (c. Obradors - c. Corders);41.527397;2.148158
 S;Santiga (c. Llobateres - Cementiri);41.527159;2.139921
@@ -15253,6 +15252,7 @@ S;Santiga (c. Llobateres - rtda. Arraona);41.524524;2.146519
 S;Santiga (av.Castell de Barberà-rtda.Arraona);41.523412;2.145745
 S;Castell de Barberà (Casal Santa Coloma) (D);41.519075;2.1447
 S;av. Castell de Barberà (Depuradora) (D);41.514794;2.140785
+S;Baricentro;41.50785;2.136477
 S;rda. Santa Maria - rda. Indústria (D);41.516522;2.132428
 S;rda. Indústria (pl. Sardana) (D);41.515724;2.129868
 S;pl. Josep Tarradellas (D);41.518985;2.130702
@@ -15703,13 +15703,13 @@ S;CEIP Pau Casals - CAP Pau Casals;41.606883;1.917991
 S;ctra. la Bauma - c. Serrat;41.609103;1.914393
 S;Cementiri de Vacarisses;41.60843;1.912363
 S;Ajuntament;41.605695;1.918448
-S;pol. ind. Can Torrella (c. Venècia);41.596142;1.915961
-S;Can Torrella (av. Muriel Casals);41.592991;1.913641
 S;ctra. Olesa - ptge. Estel;41.60006;1.92087
 S;ctra. Olesa - c. Verge de Montserrat;41.597384;1.923168
 S;ctra. Olesa - c. Coll Cardús;41.593167;1.922712
 S;ctra. Olesa - bda. Font de la Mercè;41.589572;1.922799
 S;ctra. Olesa - c. Esquirol;41.593433;1.922755
+S;pol. ind. Can Torrella (c. Venècia);41.596142;1.915961
+S;Can Torrella (av. Muriel Casals);41.592991;1.913641
 S;ctra. Olesa - c. Turó Moliner;41.597643;1.923103
 S;ctra. Olesa - c. Moreneta;41.600115;1.920931
 S;ctra. Rellinars (pl. Cultura) (D);41.57689;2.005042
@@ -15721,9 +15721,6 @@ S;Mercat de la Independència (D);41.563475;2.007816
 S;Estació d'FGC Rambla (AH) PD;41.559841;2.00755
 S;Terrassa (estació d'autobusos) PNL;41.55661;2.008089
 L;M13;el Burès (Estació d'FGC);Vacarisses-Castellbell i el Vilar - Transportes Generales de Olesa, SA
-S;El Fresno;41.613771;1.894544
-S;El Pou Gran;41.608059;1.900755
-S;Ca l'Oliva;41.606634;1.901256
 S;Terrassa (estació d'autobusos) PNL;41.55661;2.008089
 S;Rbla d'Ègara - c. Blasco de Garay Estació d'FGC Rambla (H);41.56002;2.007753
 S;Mercat de la Independència (A);41.563484;2.007992
@@ -15740,6 +15737,9 @@ S;ctra. Olesa - c. Barceloneta;41.601668;1.919011
 S;ctra. la Bauma - c. Llibertat;41.603589;1.918591
 S;CEIP Pau Casals - CAP Pau Casals;41.606883;1.917991
 S;ctra. la Bauma - c. Serrat;41.609103;1.914393
+S;El Fresno;41.613771;1.894544
+S;El Pou Gran;41.608059;1.900755
+S;Ca l'Oliva;41.606634;1.901256
 S;Cementiri de Vacarisses;41.60843;1.912363
 S;Ajuntament;41.605695;1.918448
 S;pol. ind. Can Torrella (c. Venècia);41.596142;1.915961
@@ -16211,11 +16211,11 @@ S;Estació d'FGC d'Olesa;41.540984;1.88912
 S;av. Francesc Macià (pl. Catalunya);41.54248;1.892628
 S;rtda. Escola Povill (La Central);41.541241;1.899436
 L;M30;Sta. Coloma G.;Sta. Coloma G.-Montgat - DIREXIS TUSGSAL
-S;Pla de Montgat;41.4749;2.288585
-S;Pla de Montgat;41.474975;2.288572
 S;La Virreina;41.477184;2.278977
 S;La Virreina - Ciutat Comtal;41.4758;2.279537
 S;Camí d'Alella;41.474079;2.281037
+S;Pla de Montgat;41.4749;2.288585
+S;Pla de Montgat;41.474975;2.288572
 S;Pl. de la Mare;41.471684;2.284507
 S;Monsolís;41.470245;2.28936
 S;Estació Montgat Nord;41.469066;2.286694
@@ -16490,7 +16490,7 @@ S;c. Hospitalet - Can Serra (c.Orquídies - Estació);41.600926;1.891873
 S;urb. el Palà (Garden) - Camí de l'estació parada bus;41.60597;1.872986
 S;el Ventaiol (Poliesportiu);41.61097;1.86922
 S;urb. Camí de la Creu - c. dels Torrents;41.604616;1.871741
-L;M5A;Ajuntament;Vacarisses: els Caus - IES - Transportes Generales de Olesa, SA
+L;M5A;Can Serra (c. Calaf);Vacarisses: els Caus - IES - Transportes Generales de Olesa, SA
 S;el Ventaiol (Poliesportiu);41.61097;1.86922
 S;urb. el Palà (Garden) - Camí de l'estació parada bus;41.60597;1.872986
 S;urb. Camí de la Creu - c. dels Torrents;41.604616;1.871741
@@ -16501,27 +16501,27 @@ S;ctra. Olesa - c. Moreneta;41.600115;1.920931
 S;els Caus (plaça Caus);41.6105;1.956443
 S;els Caus (c. Roure Monjo);41.608802;1.946269
 S;els Cupots;41.607713;1.942656
-S;ctra. la Bauma - c. Calvari;41.604541;1.918625
-S;pol. ind. Can Torrella (c. Venècia);41.596142;1.915961
-S;Can Torrella (IES);41.592669;1.913589
-S;c. Hospitalet - Can Serra (c.Orquídies - Estació);41.600926;1.891873
-S;Can Serra (c. Calaf);41.596549;1.894299
 S;urb. la Coma;41.60094;1.910879
 S;ctra. Olesa - c. Barceloneta;41.601668;1.919011
 S;ctra. la Bauma - c. Llibertat;41.603589;1.918591
+S;ctra. la Bauma - c. Calvari;41.604541;1.918625
 S;CEIP Pau Casals - CAP Pau Casals;41.606883;1.917991
 S;ctra. la Bauma - c. Serrat;41.609103;1.914393
 S;Cementiri de Vacarisses;41.60843;1.912363
 S;Ajuntament;41.605695;1.918448
+S;pol. ind. Can Torrella (c. Venècia);41.596142;1.915961
+S;Can Torrella (IES);41.592669;1.913589
+S;c. Hospitalet - Can Serra (c.Orquídies - Estació);41.600926;1.891873
+S;Can Serra (c. Calaf);41.596549;1.894299
 L;M5A;el Ventaiol (Poliesportiu);Vacarisses: els Caus - IES - Transportes Generales de Olesa, SA
-S;Ajuntament;41.605695;1.918448
-S;urb. la Coma;41.60094;1.910879
 S;Can Torrella (IES);41.592669;1.913589
 S;pol. ind. Can Torrella (Poliesportiu);41.595994;1.916255
 S;ctra. Olesa - bda. Font de la Mercè;41.589572;1.922799
 S;ctra. Olesa - c. Esquirol;41.593433;1.922755
 S;ctra. Olesa - c. Turó Moliner;41.597643;1.923103
 S;ctra. Olesa - c. Moreneta;41.600115;1.920931
+S;Ajuntament;41.605695;1.918448
+S;urb. la Coma;41.60094;1.910879
 S;ctra. Olesa - c. Barceloneta;41.601668;1.919011
 S;els Cupots;41.607713;1.942656
 S;els Caus (c. Roure Monjo);41.608802;1.946269
@@ -16638,8 +16638,8 @@ S;les Obagues;41.548597;1.948157
 S;els Pinets (D);41.550935;1.951702
 S;l'Era (D);41.552896;1.952884
 S;c. Orenetes, 5 (Correus);41.555021;1.954578
-S;pol. ind. Can Mitjans;41.561796;1.962462
 S;IES Viladecavalls (Bomberos Voluntarios de Viladecavalls);41.559561;1.961327
+S;pol. ind. Can Mitjans;41.561796;1.962462
 S;plaça Doré (H);41.557376;2.007497
 S;Rbla d'Ègara - c. Blasco de Garay Estació d'FGC Rambla (H);41.56002;2.007753
 L;M6A;c. Baix (Biblioteca);Viladecavalls - Terrassa (llançadora) - Transportes Generales de Olesa, SA
@@ -16862,14 +16862,14 @@ S;Joan Maragall;41.408109;2.023985
 S;Carme Galceran - Cristòfol Colom;41.409384;2.02289
 S;St. Antoni Ma. Claret - Carme Galceran;41.412578;2.020892
 S;Pl. Països Catalans;41.414531;2.018192
-S;Verdaguer - Torras i Bages;41.415625;2.021051
-S;Ctra. de Vallvidrera - Antoni Gaudí;41.416464;2.022729
 S;Pl. Països Catalans;41.414849;2.018341
+S;Verdaguer - Torras i Bages;41.415625;2.021051
 S;Catalunya;41.417573;2.017777
 S;Rector Colom;41.418293;2.017663
 S;Cementiri - Tanatori;41.420119;2.018657
 S;Collserola;41.419621;2.021751
 S;Rotonda Vallvidrera;41.417014;2.022717
+S;Ctra. de Vallvidrera - Antoni Gaudí;41.416464;2.022729
 S;Església St. Bartomeu;41.426387;2.038109
 S;Ctra. de Vallvidrera;41.427756;2.040454
 S;Ctra. de la Rierada;41.428665;2.039842
@@ -16900,15 +16900,15 @@ S;Les Cases de Can Castellví;41.435787;2.044481
 S;c. del Bosc;41.428723;2.038445
 S;c. del Bosc - c. Canigó;41.428148;2.040141
 S;Església St. Bartomeu;41.426517;2.038246
-S;Ctra. de Vallvidrera - Av. de Collserola;41.416428;2.022502
-S;Federació Obrera;41.415167;2.019355
-S;Pl. Països Catalans;41.414531;2.018192
 S;Rotonda Vallvidrera;41.416997;2.022844
+S;Ctra. de Vallvidrera - Av. de Collserola;41.416428;2.022502
 S;Collserola;41.419539;2.021871
 S;Cementiri - Tanatori;41.420226;2.018624
 S;Rector Colom;41.41821;2.017617
 S;Narcís Monturiol;41.417463;2.017908
+S;Federació Obrera;41.415167;2.019355
 S;Pl. Països Catalans;41.414807;2.01847
+S;Pl. Països Catalans;41.414531;2.018192
 S;Onze de Setembre;41.412864;2.020788
 S;Poliesportiu;41.412199;2.020398
 S;Pas soterrat Rodalies;41.408907;2.022327
@@ -17071,8 +17071,8 @@ S;Carrer número 4 - Carrer B;41.329619;2.133333
 S;Carrer D - Carrer número 4;41.33011;2.128757
 S;Carrer D - Carrer número 6;41.324901;2.125546
 S;Carrer número 6 - Carrer F;41.324991;2.118123
-S;Mercabarna;41.331174;2.115545
 S;Mercabarna - Entrada El Prat;41.328678;2.112304
+S;Mercabarna;41.331174;2.115545
 S;Carrer K;41.33343;2.111592
 L;N1;Trinitat Nova;Mercabarna-Trinitat Nova - DIREXIS TUSGSAL
 S;Carrer K;41.33343;2.111592
@@ -18751,13 +18751,13 @@ S;Vallpineda (ctra.Sitges-Ramon Casas) MB0137;41.244913;1.79317
 S;pl. Catalunya - c. Mossèn Miret;41.258812;1.773016
 S;les Roquetes (av.Catalunya - Eduard Toldrà);41.231379;1.74381
 S;Vilanova i la Geltrú (estació d'autobusos);41.220381;1.730516
-S;av. Catalunya - pg. Narcís Bardagí MB0144;41.20738;1.672961
 S;ctra. Vilanova (Cal Xum) (A);41.281936;1.723557
 S;Sant Miquel d'Olèrdola (A) MB0171;41.321251;1.721741
 S;Vilafranca del Penedès (estació d'autobusos);41.3416;1.701853
 S;Vilafranca del Penedès (estació d'autobusos);41.3416;1.701853
 S;Sant Miquel d'Olèrdola (D);41.321138;1.721794
 S;ctra. Vilanova (Cal Xum) (D);41.281716;1.723215
+S;av. Catalunya - pg. Narcís Bardagí MB0144;41.20738;1.672961
 S;Vilanova i la Geltrú (estació d'autobusos);41.220381;1.730516
 S;les Roquetes (av.Catalunya - Eduard Toldrà);41.231379;1.74381
 S;pl. Catalunya - c. Bisbe Aguilera;41.2589;1.773289
@@ -18978,8 +18978,8 @@ S;Balmes - Gran Via;41.387613;2.164736
 S;Balmes - Pelai;41.385956;2.166933
 S;Pl. Catalunya;41.387428;2.17092
 L;N50;Estació d'FGC Enllaç (pl. Joan Serrats - Pastisseria Roma);Barcelona - Martorell (SN) - Soler i Sauret, SA
-S;c. Laureà Miró - ctra. del Sanson;41.38685;2.040065
 S;rda. Universitat - c. Balmes;41.38689;2.166886
+S;c. Laureà Miró - ctra. del Sanson;41.38685;2.040065
 S;Indústria - Sant Josep;41.386817;2.037403
 S;av. València - pg. Pi i Margall PNL;41.409887;2.018696
 S;av. Prat de la Riba - c. Vallès i Ribot;41.421816;1.997209
@@ -20137,12 +20137,12 @@ S;av. Mar - Torrentó de Can Gelat;41.635518;2.725192
 S;av. Barcelona - c. Ausiàs March;41.639099;2.730505
 S;av. Barcelona - av. Verge de Montserrat;41.641445;2.73685
 L;N9;Barcelona;Barcelona-Tiana - DIREXIS TUSGSAL
-S;Parc Joan Armengol;41.486519;2.270266
-S;Petanca;41.48654;2.268584
-S;Camí Dalt d'Alella - Edith Llaurador;41.48496;2.268154
 S;Poliesportiu;41.490862;2.261548
 S;Barri Gosch;41.487855;2.26581
+S;Parc Joan Armengol;41.486519;2.270266
+S;Petanca;41.48654;2.268584
 S;Edith Llaurador;41.485153;2.267812
+S;Camí Dalt d'Alella - Edith Llaurador;41.48496;2.268154
 S;Església;41.484013;2.267927
 S;Isaac Albéniz;41.482921;2.268203
 S;Pg. Vilesa - Consultori;41.480323;2.268252
@@ -20893,8 +20893,8 @@ S;pol. ind. Can Graells (Roche);41.491744;2.057729
 S;av. Generalitat (Deutsche Bank);41.492269;2.056571
 S;Can Sant Joan (grífols) (A);41.491996;2.052861
 S;pol. ind. Can Sant Joan (Morillo);41.491322;2.048786
-S;pol. ind. Can Sant Joan (Dermofarm);41.48719;2.046905
 S;c. Sena (Banc de Sabadell) (A);41.489267;2.051737
+S;pol. ind. Can Sant Joan (Dermofarm);41.48719;2.046905
 S;Can Sant Joan (Correus);41.487185;2.050559
 S;Pla de Can Canyameres (av. Via Augusta);41.484839;2.054991
 S;Av. d'Europa. 16-21 (salvesen Logística);41.488061;2.049319
@@ -22012,11 +22012,11 @@ S;Sant Pere Sacarrera (c. Orient);41.488668;1.653664
 S;av. Montserrat - c. Dr. Ferran;41.465079;1.667163
 S;av. Montserrat - cruïlla les Deus (D) MB0251;41.461941;1.66684
 S;la Bòria;41.461073;1.670702
-S;av. Ú d'Octubre;41.418082;1.708656
-S;Escola Intermunicipal;41.422925;1.78097
 S;c. la Carretera - c. Pirineu (D);41.451031;1.701927
+S;av. Ú d'Octubre;41.418082;1.708656
 S;c. Segismon Tomeu - c. Joan i Jaume Ràfols;41.444622;1.732005
 S;Lavit (c. Molí - c. Major);41.446837;1.730763
+S;Escola Intermunicipal;41.422925;1.78097
 S;Ca l'Arseni (rbla.Generalitat - Pi i Margall);41.424757;1.782976
 S;pl. Pont Romà (PuntBus);41.425428;1.790123
 S;pl. Manuel Raventós (D);41.422729;1.790375
@@ -22037,9 +22037,9 @@ S;pl. Pont Romà - c. Mercè Cabestany;41.425812;1.789964
 S;Caves Codorniu;41.433973;1.796105
 S;Ca l'Arseni (rbla.Generalitat - pl.Pau Casals);41.424764;1.782764
 S;Escola Intermunicipal;41.422925;1.78097
-S;av. Ú d'Octubre;41.418082;1.708656
 S;Lavit (c. Molí - c. Major);41.446837;1.730763
 S;c. Segismon Tomeu - c. Joan i Jaume Ràfols;41.444622;1.732005
+S;av. Ú d'Octubre;41.418082;1.708656
 S;c. la Carretera - c. Pirineu (A) MB0183;41.451138;1.701855
 S;la Bòria;41.461073;1.670702
 S;av. Montserrat - cruïlla les Deus (A);41.461995;1.666935
@@ -22069,8 +22069,8 @@ S;Riera Principal (pl. Germans Lleonard) (D);41.491728;2.295299
 S;Riera Principal - c. Llorer (D);41.487127;2.298944
 S;av. Rosers - c. Camèlies MNG;41.485313;2.301587
 S;av. Rosers - av. Badalona MNG;41.482103;2.30335
-S;c. Amadeu I - ctra. N-II;41.476707;2.30756
 S;ctra. Granollers (Can Torras) MB0258;41.48462;2.302479
+S;c. Amadeu I - ctra. N-II;41.476707;2.30756
 S;Gran Via - c. Sardenya;41.398757;2.180337
 S;pl. Tetuan (c. Roger de Flor) PD;41.395153;2.176308
 S;rda. Sant Pere, 21 (pl. Urquinaona);41.38957;2.17416
@@ -22089,17 +22089,10 @@ S;Estació d'FGC Rambla (AH) PD;41.559841;2.00755
 S;Concili Egarenc (r.Pare Alegre - c.Lepant);41.554216;2.007868
 S;av. Meridiana - c. Escòcia;41.429175;2.183655
 S;av. Meridiana - c. Felip II (Sagrera);41.419973;2.186735
-L;e2.2;Parc Vallès (c.Colom - pl.Tecnologia) (H);Barcelona (Zona Universitària) - Terrassa - Marfina Bus, SA
+L;e2.2;Estació d'FGC Rambla (AH) PD;Barcelona (Zona Universitària) - Terrassa - Marfina Bus, SA
 S;av. Diagonal - Fac. Arquitectura (Zona Univ.);41.384861;2.11402
 S;Palau Reial;41.38585;2.11795
 S;av. Diagonal (Maria Cristina carril central);41.387845;2.125767
-S;Parc Vallès (c.Colom - pl.Tecnologia) (AH);41.547952;2.027628
-S;Santa Eulàlia (av.Glòries - c.Bages) (A) PD;41.553324;2.026607
-S;av. Glòries (pl. Països Catalans) (A) PD;41.558479;2.028095
-S;av. Barcelona (pl. Catalunya) PD;41.566783;2.026689
-S;Estació del Nord (esculptura Malèvitx);41.570288;2.013263
-S;pl. Ricard Camí (Politècnic) (AH);41.566152;2.006415
-S;Estació d'FGC Rambla (AH) PD;41.559841;2.00755
 S;Concili Egarenc (c.Tren de Baix - c.Lepant);41.553655;2.008567
 S;Rbla d'Ègara - c. Blasco de Garay Estació d'FGC Rambla (H);41.56002;2.007753
 S;pl. Ricard Camí (Politècnic) (H);41.566206;2.006602
@@ -22108,9 +22101,16 @@ S;plaça Catalunya (av. Barcelona) (H);41.56681;2.026529
 S;av. Glòries (pl. Països Catalans) (D);41.558459;2.027872
 S;Santa Eulàlia (av.Glòries - c.Bages) (D) PD;41.552978;2.026341
 S;Parc Vallès (c.Colom - pl.Tecnologia) (H);41.548128;2.027368
-L;e2.2;av. Diagonal – Fac. Empresarials (Zona univ.);Barcelona (Zona Universitària) - Terrassa - Marfina Bus, SA
-S;Parc Vallès (c.Colom - pl.Tecnologia) (H);41.548128;2.027368
 S;Parc Vallès (c.Colom - pl.Tecnologia) (AH);41.547952;2.027628
+S;Santa Eulàlia (av.Glòries - c.Bages) (A) PD;41.553324;2.026607
+S;av. Glòries (pl. Països Catalans) (A) PD;41.558479;2.028095
+S;av. Barcelona (pl. Catalunya) PD;41.566783;2.026689
+S;Estació del Nord (esculptura Malèvitx);41.570288;2.013263
+S;pl. Ricard Camí (Politècnic) (AH);41.566152;2.006415
+S;Estació d'FGC Rambla (AH) PD;41.559841;2.00755
+L;e2.2;av. Diagonal – Fac. Empresarials (Zona univ.);Barcelona (Zona Universitària) - Terrassa - Marfina Bus, SA
+S;Parc Vallès (c.Colom - pl.Tecnologia) (AH);41.547952;2.027628
+S;Parc Vallès (c.Colom - pl.Tecnologia) (H);41.548128;2.027368
 S;Santa Eulàlia (av.Glòries - c.Bages) (A) PD;41.553324;2.026607
 S;av. Glòries (pl. Països Catalans) (A) PD;41.558479;2.028095
 S;av. Barcelona (pl. Catalunya) PD;41.566783;2.026689
@@ -22354,9 +22354,9 @@ S;av. Maria Torras - rbla. Pinetons (H) PD;41.503781;2.159222
 S;rbla. Pinetons (Pavelló Joan Creus) PD MNG;41.501101;2.15761
 S;c. García Lorca (pl. Palau Ausit) (H);41.501801;2.159771
 S;rbla. Sant Andreu - c. Pau Casals (H) MNG;41.500064;2.162387
-S;c. Sarrià de Ter - c. Tamarit MNG;41.496143;2.16579
 S;rbla. Sant Jordi (Casal de Cultura) PNL;41.49801;2.15869
 S;rbla. Sant Jordi (pl. Font) PD;41.495978;2.163296
+S;c. Sarrià de Ter - c. Tamarit MNG;41.496143;2.16579
 S;rbla. Sant Jordi - c. Sarrià de Ter PD;41.494791;2.165929
 S;c. Sant Jaume - c. del Mercè parada bus (CEIP el Martinet) PNL;41.493708;2.167893
 S;av. Meridiana - av. Rio de Janeiro;41.443061;2.18625
@@ -22499,7 +22499,6 @@ S;av. Meridiana - c. Muntanya (el Clot);41.411074;2.18703
 S;av. Meridiana - c. Hondures (Sagrera) PNL;41.422107;2.18706
 S;Barcelona Sant Andreu (estació d'autobusos);41.431401;2.183053
 S;av. Meridiana (pl. Mn. Clapés);41.442273;2.186384
-S;av. Catalunya - c. de Dalt;41.595199;2.180498
 S;av.11 Setembre (Entrada CIM Vallès) (A) MB0105;41.531421;2.193335
 S;av.Verdaguer - c.Berenguer d'Entença (A) MB0316;41.532674;2.187186
 S;av. Jacint Verdaguer - Rambla (A) MB0664;41.535325;2.183792
@@ -22515,6 +22514,7 @@ S;av. Catalunya - c. Arimon;41.578231;2.181888
 S;av. Catalunya, 190 - c. Can Cortès (A) MB0325;41.584728;2.180461
 S;av. Catalunya (pl. Alzina) (A) MB0327;41.590413;2.180044
 S;av. Catalunya, 370 - av. Folch i Torres;41.59465;2.180469
+S;av. Catalunya - c. de Dalt;41.595199;2.180498
 S;el Tint (av. Pi i Margall) (A) MB0405;41.624975;2.17014
 S;Caldes de Montbui (estació d'autobusos);41.629302;2.165768
 S;Torre Marimon (IRTA);41.613418;2.169228

@@ -98,9 +98,22 @@ public class LinesActivity extends Activity {
 		list.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, line.getStops()));
 	}
 
-	/** Sends the stop to MainActivity. */
+	/** Sends the stop to MainActivity, and all the stops of the line to draw it. */
 	private void chooseStop(Stop stop) {
+		int size = line.getStops().size();
+		String[] names = new String[size];
+		double[] lats = new double[size];
+		double[] lons = new double[size];
+		for (int i = 0; i < size; i++) {
+			names[i] = line.getStops().get(i).getName();
+			lats[i] = line.getStops().get(i).getLat();
+			lons[i] = line.getStops().get(i).getLon();
+		}
+
 		Intent result = new Intent();
+		result.putExtra("names", names);
+		result.putExtra("lats", lats);
+		result.putExtra("lons", lons);
 		result.putExtra("name", stop.getName());
 		result.putExtra("lat", stop.getLat());
 		result.putExtra("lon", stop.getLon());
