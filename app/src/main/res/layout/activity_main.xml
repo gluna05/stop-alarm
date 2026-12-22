@@ -37,6 +37,12 @@
             android:max="18" />
 
         <Button
+            android:id="@+id/button_lines"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/choose_bus" />
+
+        <Button
             android:id="@+id/button"
             android:layout_width="match_parent"
             android:layout_height="64dp"

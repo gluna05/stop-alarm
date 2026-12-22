@@ -36,12 +36,14 @@ public class MainActivity extends Activity implements MapEventsReceiver {
 	private TextView textRadius;
 	private SeekBar seekRadius;
 	private Button button;
+	private Button buttonLines;
 
 	private MyLocationNewOverlay myLocation;
 	private Marker marker;
 	private Polygon circle;
 
 	private GeoPoint stop = null;
+	private String stopName = ""; // empty if the stop was chosen on the map
 	private SharedPreferences prefs;
 
 	@Override
@@ -56,6 +58,7 @@ public class MainActivity extends Activity implements MapEventsReceiver {
 		textRadius = findViewById(R.id.radius_text);
 		seekRadius = findViewById(R.id.radius_bar);
 		button = findViewById(R.id.button);
+		buttonLines = findViewById(R.id.button_lines);
 
 		createMap();
 		loadLastTrip();
@@ -86,7 +89,25 @@ public class MainActivity extends Activity implements MapEventsReceiver {
 			}
 		});
 
+		buttonLines.setOnClickListener(new View.OnClickListener() {
+			@Override
+			public void onClick(View view) {
+				startActivityForResult(new Intent(MainActivity.this, LinesActivity.class), 1);
+			}
+		});
+
 		if (!hasPermission()) askPermission();
+	}
+
+	/** Receives the stop chosen in LinesActivity. */
+	@Override
+	protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+		if (resultCode != RESULT_OK) return;
+
+		stop = new GeoPoint(data.getDoubleExtra("lat", 0), data.getDoubleExtra("lon", 0));
+		stopName = data.getStringExtra("name");
+		map.getController().setCenter(stop);
+		updateScreen();
 	}
 
 	private void createMap() {
@@ -128,6 +149,7 @@ public class MainActivity extends Activity implements MapEventsReceiver {
 			double lat = Double.parseDouble(prefs.getString("lat", "0"));
 			double lon = Double.parseDouble(prefs.getString("lon", "0"));
 			stop = new GeoPoint(lat, lon);
+			stopName = prefs.getString("name", "");
 			map.getController().setCenter(stop);
 		}
 	}
@@ -136,6 +158,7 @@ public class MainActivity extends Activity implements MapEventsReceiver {
 		SharedPreferences.Editor editor = prefs.edit();
 		editor.putString("lat", String.valueOf(stop.getLatitude()));
 		editor.putString("lon", String.valueOf(stop.getLongitude()));
+		editor.putString("name", stopName);
 		editor.putInt("radius", seekRadius.getProgress());
 		editor.apply();
 	}
@@ -149,6 +172,7 @@ public class MainActivity extends Activity implements MapEventsReceiver {
 	public boolean singleTapConfirmedHelper(GeoPoint point) {
 		if (TripService.running) return false;
 		stop = point;
+		stopName = "";
 		updateScreen();
 		return true;
 	}
@@ -212,16 +236,22 @@ public class MainActivity extends Activity implements MapEventsReceiver {
 			textStatus.setText(TripService.message);
 			button.setText(R.string.stop);
 			button.setEnabled(true);
+			buttonLines.setEnabled(false);
 			seekRadius.setEnabled(false);
 		} else {
 			button.setText(R.string.start);
+			buttonLines.setEnabled(true);
 			seekRadius.setEnabled(true);
 
 			if (stop == null) {
 				textStatus.setText(R.string.choose_stop);
 				button.setEnabled(false);
 			} else {
-				textStatus.setText(R.string.ready);
+				if (stopName.isEmpty()) {
+					textStatus.setText(R.string.ready);
+				} else {
+					textStatus.setText(stopName);
+				}
 				button.setEnabled(true);
 			}
 		}

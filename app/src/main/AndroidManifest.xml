@@ -27,6 +27,8 @@
             </intent-filter>
         </activity>
 
+        <activity android:name=".LinesActivity" />
+
         <service
             android:name=".TripService"
             android:exported="false"

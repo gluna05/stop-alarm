@@ -8,7 +8,7 @@ Sometimes I fall asleep on the bus and I'm afraid of missing my stop. A normal a
 
 ## How to use it
 
-1. Tap your stop on the map
+1. Choose your bus line and your stop, or tap any place on the map
 2. Choose the distance (from 200 m to 2 km)
 3. Press Start and lock the phone
 
@@ -17,15 +17,26 @@ When you are close to the stop it rings and vibrates until you stop it. If the G
 ## Code
 
 - `MainActivity`: the screen with the map
+- `LinesActivity`: the list of bus lines and stops
 - `TripService`: follows the trip and plays the alarm
 - `Trip`: calculates when to ring and how often to check the GPS
 
 It is made in Java, with OpenStreetMap for the map. To build it, open the project with Android Studio or run `./gradlew assembleDebug`. It needs Android 10 or newer.
 
+## Bus lines
+
+The app has the lines of AMB (the metropolitan area of Barcelona). They are in `lines.txt`, which is created from the open data in GTFS format:
+
+```
+python tools/create_lines.py folder_with_the_gtfs
+```
+
 ## To do
 
-- Search the stop by name
+- Add the buses of TMB
 - Save favourite stops
 - It doesn't work on the metro because there is no GPS
 
 Map: © OpenStreetMap contributors
+
+Bus data: AMB, 22 December 2026

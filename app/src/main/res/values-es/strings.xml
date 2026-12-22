@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Stop Alarm</string>
-    <string name="choose_stop">Toca tu parada en el mapa</string>
+    <string name="choose_stop">Elige tu bus o toca el mapa</string>
     <string name="ready">Todo listo</string>
     <string name="wake_me_at">Despiértame %1$d m antes</string>
     <string name="start">Empezar</string>
@@ -13,4 +13,8 @@
     <string name="turn_on_gps">Activa la ubicación del móvil</string>
     <string name="channel_trip">Viaje en curso</string>
     <string name="channel_alarm">Alarma</string>
+    <string name="choose_bus">Elegir parada de bus</string>
+    <string name="choose_line">Elige tu línea</string>
+    <string name="search_hint">Número o destino</string>
+    <string name="data_source">Datos: AMB, 22 de diciembre de 2026</string>
 </resources>
