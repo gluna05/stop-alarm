@@ -25,10 +25,10 @@ It is made in Java, with OpenStreetMap for the map. To build it, open the projec
 
 ## Bus lines
 
-The app has the lines of AMB (the metropolitan area of Barcelona). They are in `lines.txt`, which is created from the open data in GTFS format:
+The app has the lines of AMB and the interurban buses of the Generalitat that go near Barcelona. They are in `lines.txt`, which is created from the open data in GTFS format:
 
 ```
-python tools/create_lines.py folder_with_the_gtfs
+python tools/create_lines.py amb_folder generalitat_folder
 ```
 
 ## To do
@@ -39,4 +39,4 @@ python tools/create_lines.py folder_with_the_gtfs
 
 Map: © OpenStreetMap contributors
 
-Bus data: AMB, 22 December 2026
+Bus data: AMB (22 December 2026) and Generalitat de Catalunya. Departament de Territori, Habitatge i Transició Ecològica (18 December 2026)

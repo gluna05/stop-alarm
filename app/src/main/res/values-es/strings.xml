@@ -16,5 +16,5 @@
     <string name="choose_bus">Elegir parada de bus</string>
     <string name="choose_line">Elige tu línea</string>
     <string name="search_hint">Número o destino</string>
-    <string name="data_source">Datos: AMB, 22 de diciembre de 2026</string>
+    <string name="data_source">Datos: AMB (22 de diciembre de 2026) y Generalitat de Catalunya. Departament de Territori, Habitatge i Transició Ecològica (18 de diciembre de 2026)</string>
 </resources>
