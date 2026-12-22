@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Stop Alarm</string>
+    <string name="choose_stop">Toca tu parada en el mapa</string>
+    <string name="ready">Todo listo</string>
+    <string name="wake_me_at">Despiértame %1$d m antes</string>
+    <string name="start">Empezar</string>
+    <string name="stop">Parar</string>
+    <string name="searching_gps">Buscando GPS…</string>
+    <string name="distance_left">%1$.1f km hasta tu parada</string>
+    <string name="arriving">¡Despierta! Tu parada está cerca</string>
+    <string name="gps_lost">Sin GPS. Mira por dónde vas</string>
+    <string name="need_location">La app necesita tu ubicación precisa. Puedes activarla en los ajustes del móvil</string>
+    <string name="turn_on_gps">Activa la ubicación del móvil</string>
+    <string name="channel_trip">Viaje en curso</string>
+    <string name="channel_alarm">Alarma</string>
+</resources>
